@@ -1,9 +1,3 @@
 # Limitations
 
-Current limitations:
-
-- Project is in setup and data foundation stage.
-- No data transformations have been implemented.
-- No models, estimates, validations, or IFRS 9 results exist yet.
-- Original datasets are not versioned in Git.
-
+The historical engine is a research demonstration. PD calibration drift, outcome maturity, unresolved recoveries, macro data vintages and ECL date alignment limit interpretation. See the [audit](research_audit.md) and [release rules](model_governance.md). Source files and fitted models require separate local access.
