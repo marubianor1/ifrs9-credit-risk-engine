@@ -106,3 +106,7 @@
 ## E16 — Recovery cash-flow identification and LGD target reconstruction
 
 [Report](e16_report.md) · [Evidence](../reports/e16/input.json). Strict three-month replay retained 11,667 unique terminal assignments. Only 80 of 2,343 mature resolved OOT entries had reported loss and complete recovery fields. Mean LGD bounds were 0.78–97.37%. The month-24 MAE change reversed from −0.76 percentage points under recorded targets with open cases set to zero to +0.17 under uniform zero completion of unsupported amounts. Seek settlement evidence before model replacement. No ECL integration. Two runs matched across five files, 228 tests passed and Ruff passed.
+
+## Working Paper 2 · December 2026
+
+[Draft](working_paper_2_draft.md) and [PDF](../papers/wp2/working_paper_2.pdf). E03 through E03D, E05, E13 and E16 connect cure timing and competing exits to the limits of recovery evidence. Only 80 of 2,343 mature resolved entries meet the support rule. E08 remains blocked. Clean pdfLaTeX and BibTeX builds matched byte for byte with no final warnings. Source checksums verified, 228 tests passed with 16 warnings and Ruff passed.

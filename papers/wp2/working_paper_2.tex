@@ -1,0 +1,338 @@
+% Run pdflatex, bibtex, pdflatex, pdflatex in a clean paper directory.
+\begin{filecontents*}{paperapa.bst}
+ENTRY { formatted } {} {}
+FUNCTION {article} { "\par\noindent " write$ formatted write$ newline$ }
+FUNCTION {misc} { article }
+READ
+ITERATE {call.type$}
+\end{filecontents*}
+
+
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,booktabs,graphicx,xcolor,microtype,fancyhdr}
+\usepackage[margin=24mm,headheight=16pt,headsep=9mm,top=26mm,bottom=25mm]{geometry}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{173650}
+\definecolor{teal}{HTML}{086B68}
+\hypersetup{colorlinks=true,urlcolor=teal,pdftitle={Outcome Measurement in Mortgage Workouts and Competing Exits: Evidence on Censoring, Cure Probation, and Partial Identification},pdfauthor={Mario Andres Rubiano Rojas}}
+\urlstyle{same}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{teal}MORTGAGE CREDIT RISK\quad /\quad WORKING PAPER 02}
+\fancyhead[R]{\small\sffamily December 2026}
+\fancyfoot[L]{\small\sffamily\color{ink}Mario Andres Rubiano Rojas}
+\fancyfoot[R]{\sffamily\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\linespread{1.03}\raggedbottom
+\setlength{\emergencystretch}{1em}
+
+
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\begin{document}
+{\raggedright\LARGE\sffamily\bfseries\color{ink} Outcome Measurement in Mortgage Workouts and Competing Exits: Evidence on Censoring, Cure Probation, and Partial Identification\par}\medskip
+\textbf{Mario Andres Rubiano Rojas}
+
+Independent reproducible research portfolio, Brisbane, Australia \textperiodcentered{} December 2026
+
+\section*{\color{ink}Abstract}
+
+A recorded cure can close a default episode without establishing the amount recovered. We trace how that distinction affects mortgage loss measurement in Freddie Mac servicing histories. Of 5,805 archived cures with a zero target, 5,804 used a fallback. Correcting the probation clock still left 2,043 repeated terminal assignments. After assigning each terminal once, only 80 of 2,343 mature resolved out-of-time episodes met a strict recovery evidence rule. Under bounded severity the mean can range from 0.78\% to 97.37\%. Both the sign of a consolidation effect and the ranking of severity models depend on which observations enter the comparison. A separate competing-exit analysis underestimates cumulative default for the 2022 cohort. We propose a validation sequence that establishes the event, the owner of each payment and the support for its amount before interpreting forecast accuracy.
+
+Keywords: mortgage workouts, cure probation, competing risks, partial identification, loss given default
+
+\section*{\color{ink}1. Introduction and research question}
+
+When a mortgage returns to current status, the servicing record answers a question about payment behaviour. It may leave another question open. How much did the lender recover after expenses, and when? Treating both questions as settled at cure can make a forecast look too high even when the direction of its economic error is unknown.
+
+We ask whether conclusions about loss given default (LGD) survive changes in outcome construction. We first hold forecasts fixed while changing resolution eligibility, cure timing and terminal ownership. We then examine model rankings and bound missing amounts. A separate probability of default (PD) study tests the related problem of borrowers leaving the risk set before default.
+
+The common principle is to state who remains observable at each horizon. A resolved-only comparison estimates performance among recorded exits. Its relevance to the original population depends on what happened to every omitted case.
+
+\clearpage
+
+\section*{\color{ink}2. Theoretical framework and literature justification}
+
+Chiang and Tsai (2026) study mortgage recovery rates and lags jointly. Timing matters even for identical nominal proceeds because their present values differ. If slower workouts tend to be more costly, conditioning on completion by the extraction date can select low losses. A survival adjustment can recover event weights under conditional independent censoring. It cannot supply missing settlement amounts for loans already classified as cured.
+
+Let K denote episodes with supported bounded losses, N the eligible count and M the number without supported losses. The Manski-style argument assigns each unknown value either endpoint of the unit interval. With no further restrictions the identified set for the mean is
+
+\[L=N^{-1}\sum_{i\in K}y_i,\qquad U=L+M/N,\qquad O/E\in[L/\bar p,U/\bar p],\quad \bar p>0.\]
+
+This interval measures ambiguity about missing outcomes. Sampling more observations under the same reporting mechanism need not narrow it. Its interpretation depends on the bounded target and the evidence rule.
+
+Saavedra et al. (2024) motivate competing risks for lifetime credit loss. With monthly default and repayment hazards d and r among surviving loans, the cumulative incidence of default is
+
+\[F_D(t)=\sum_{j=1}^{t}d_j\prod_{k<j}(1-d_k-r_k).\]
+
+Removing repayment from the product estimates net risk under a different survival process. Compounding a single annual probability also discards duration dependence. Neither operation guarantees a well-calibrated forecast.
+
+IFRS 9 and AASB 9 require a forward-looking, probability-weighted assessment of discounted expected cash shortfalls (Australian Accounting Standards Board, 2025; International Accounting Standards Board, 2014). Twelve-month expected credit loss (ECL) includes lifetime shortfalls associated with defaults possible in the coming year. The Basel internal ratings-based (IRB) capital framework under APS 113 has a separate prudential purpose, including long-run PD and downturn LGD considerations (Australian Prudential Regulation Authority, 2026). A diagnostic probation period establishes no regulatory equivalence.
+
+\clearpage
+
+\section*{\color{ink}3. Data, episode reconstruction and reproducibility}
+
+The workout replay spans 1,799,330 monthly observations on 24,171 Freddie Mac loans that triggered default through March 2026. A loan enters default after at least three months of delinquency, an RA status or a zero-balance code of 02, 03 or 09. Out-of-time (OOT) entries run from January 2022 through March 2025. Later records can resolve earlier episodes. The experiments are retrospective.
+
+A default opens a workout and resets the clean-month count. Further default months keep it open. A missing month breaks a clean streak. The strict rule requires three subsequent observed non-default months. After cure, a fresh default creates another entry. The original search takes the first terminal within 60 months of each entry, with cure winning ties. This permits a single terminal to appear in multiple workouts.
+
+The audit first reproduces the archived episode keys, resolution dates and bounded targets. It then changes one convention at a time. E03D assigns a shared terminal to the latest eligible entry before partitioning the sample. E16 checks each dated service record against the interval between successive entries. Changing the attribution rule does not establish legal ownership of a payment.
+
+Recorded severity uses positive removal balance when available and otherwise entry exposure. Signed recoveries and expenses are discounted at the monthly coupon, added to the balance and scaled by it. The result is clipped to the unit interval. For a cure the inherited discount clock stops at cure, including when a terminal appears later. Reported loss serves as evidence without being added again.
+
+We match frozen lgd\_v1\_2 forecasts by loan and entry. Observed over expected (O/E) divides mean outcome by mean prediction on identical entries. Mean absolute error (MAE) and root mean squared error (RMSE) weight episodes equally. For paired contrasts, summing influences within loans before estimating variance allows repeated workouts to covary (Cameron \& Miller, 2015). Intervals are conditional on the historical cohorts.
+
+The lifetime PD sample begins instead with active loans at first report. It cannot be pooled with the workout population, which conditions on default. Each result below identifies its experiment and denominator. The appendix links the aggregate evidence through file hashes.
+
+\clearpage
+
+\section*{\color{ink}4. Empirical results}
+
+\section*{\color{ink}4.1. Maturity changes the evaluation population}
+
+In E03 the mature subset has a higher observed loss and a smaller aggregate calibration gap. Yet individual absolute errors increase. These findings are compatible because the mean gap allows positive and negative errors to offset one another.
+
+{\small\textbf{Table 1. E03. Archived OOT results by potential follow-up}\par\smallskip\renewcommand{\arraystretch}{1.14}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
+
+Months & Resolved / eligible & Predicted & Recorded & O/E & MAE\\\midrule
+
+\ensuremath{\geq}12 & 7,552 / 7,951 & 38.32\% & 19.95\% & 0.521 & 0.421\\
+
+\ensuremath{\geq}24 & 4,660 / 4,741 & 38.20\% & 22.50\% & 0.589 & 0.424\\
+
+\ensuremath{\geq}36 & 2,426 / 2,441 & 38.12\% & 25.10\% & 0.658 & 0.431\\
+
+<36 & 5,126 / 5,510 & 38.42\% & 17.52\% & 0.456 & 0.416\\
+
+\bottomrule\end{tabular*}\par}
+
+\medskip\par\includegraphics[width=\linewidth]{figures/e03.pdf}\par{\small\itshape Figure 1. Resolution shares and severity by cohort in E03.\par}
+
+Relative to all eligible OOT resolutions, restricting to mature cohorts raises MAE by 0.0103 (95\% CI [0.0068, 0.0137]). Cure severity contributes 19.16 percentage points to the total 18.37-point forecast excess. Other components partly offset it.
+
+If only unresolved episodes have unknown losses, mean LGD over all OOT entries lies between 18.95\% and 23.97\%. This narrow interval assumes the recorded amounts on resolved cases are valid. The next test examines that assumption directly.
+
+\clearpage
+
+\section*{\color{ink}4.2. A recorded zero can be a missing amount}
+
+E03B traces 634 positive-loss cures. Terminal records coincide with cure for 24 and occur later for 610, with a median lag of 14 months. Subsequent dates alone cannot identify a delayed accounting adjustment or a new economic loss.
+
+Among 5,805 zero-target cures, one reported a gain clipped to zero. The other 5,804 used the fallback. None reported explicit zero actual loss. Current-period modification costs were nonzero for 2,929 fallback cases. Such charges warrant reconciliation without establishing net loss.
+
+{\small\textbf{Table 2. E03B. Target sensitivity by comparison unit}\par\smallskip\renewcommand{\arraystretch}{1.14}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
+
+Unit & Target & Recorded LGD & MAE & Bias (pp)\\\midrule
+
+7,552 episodes & Archived & 19.95\% & 0.42074 & 18.37\\
+
+7,552 episodes & Cut at cure & 12.51\% & 0.40439 & 25.82\\
+
+3,856 chains & Archived & 26.36\% & 0.43418 & 12.36\\
+
+3,856 chains & Cut at cure & 18.48\% & 0.41770 & 20.24\\
+
+3,856 chains & Consolidated & 21.76\% & 0.42210 & 16.96\\
+
+\bottomrule\end{tabular*}\par}
+
+\medskip\par\includegraphics[width=\linewidth]{figures/e03b.pdf}\par{\small\itshape Figure 2. Post-cure timing and alternative target definitions in E03B.\par}
+
+Bias denotes prediction minus recorded loss in percentage points (pp). Cutting the record at cure reduces MAE while widening the aggregate gap. The matched chains in this exercise use the archived episode clock. They differ from the strict-clock comparison in Section 4.4.
+
+\clearpage
+
+\section*{\color{ink}4.3. The probation clock changes the event}
+
+The archived off-by-one error counted the default row toward a three-row threshold on contiguous histories. Two subsequent clean months could therefore close the workout. E03C excludes the default month from the clean streak. A return to default before the third clean month now continues the existing episode.
+
+{\small\textbf{Table 3. E03C. All splits and observed OOT redefault among cures}\par\smallskip\renewcommand{\arraystretch}{1.14}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
+
+Probation & Entries & Resolved & All repeats & OOT redefault\\\midrule
+
+Archived & 31,685 & 29,313 & 2,348 & 33.69\%\\
+
+Strict 3 months & 30,897 & 28,259 & 2,043 & 32.10\%\\
+
+Strict 6 months & 28,507 & 25,257 & 1,203 & 24.03\%\\
+
+Strict 12 months & 26,566 & 22,424 & 579 & 13.37\%\\
+
+\bottomrule\end{tabular*}\par}
+
+\medskip\par\includegraphics[width=\linewidth]{figures/e03c.pdf}\par{\small\itshape Figure 3. Probation length, recurrence and terminal reuse in E03C.\par}
+
+Longer probation mechanically absorbs short relapses. The observed decline in redefault cannot be interpreted as better borrower behaviour. A longer clock also leaves more cases unresolved at cutoff.
+
+On 4,427 common OOT entries, recorded LGD rises from 24.77\% under the archive to 32.33\% under twelve clean months. The forecast stays at 38.67\%. Even a fixed evaluation sample therefore retains substantial target sensitivity.
+
+\clearpage
+
+\section*{\color{ink}4.4. Terminal ownership reverses the consolidation contrast}
+
+E03D changes attribution after imposing strict three-month probation. Eligible means use the entries each rule retains. The matched contrast compares each rule with duplicated attribution on the same 6,464 entries.
+
+{\small\textbf{Table 4. E03D. Eligible outcomes and matched LGD change}\par\smallskip\renewcommand{\arraystretch}{1.14}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
+
+Rule & Eligible & LGD & MAE & Matched change (pp), 95\% CI\\\midrule
+
+Duplicated & 7,233 & 21.03\% & 0.423 & Reference\\
+
+Latest only & 7,233 & 18.17\% & 0.417 & \ensuremath{-}1.34 [\ensuremath{-}1.62, \ensuremath{-}1.07]\\
+
+Cut at cure & 7,233 & 13.83\% & 0.407 & \ensuremath{-}4.06 [\ensuremath{-}4.55, \ensuremath{-}3.58]\\
+
+First consolidated & 6,464 & 16.28\% & 0.413 & +1.94 [1.61, 2.28]\\
+
+\bottomrule\end{tabular*}\par}
+
+\medskip\par\includegraphics[width=\linewidth]{figures/e03d.pdf}\par{\small\itshape Figure 4. Eligible and common-entry outcomes in E03D.\par}
+
+Consolidation appears to lower mean severity from 21.03\% to 16.28\%. Removing entries absent under consolidation first lowers the duplicated baseline to 14.34\%. Against that baseline consolidation raises severity. The population change dominates the within-entry effect.
+
+Latest ownership avoids counting the same terminal twice while retaining separate cured episodes. That feature makes it useful for an audit. Whether earlier cures incurred costs remains an empirical question.
+
+\clearpage
+
+\section*{\color{ink}4.5. Borrowers can exit before default}
+
+E05 selects a deterministic 8\% loan sample. Training uses 23,462 loans mature by December 2020. The 2021 and 2022 cohorts contain 4,043 and 3,972 entrants. A reporting gap stops follow-up. Code 01 combines prepayment with maturity. Other non-default terminal exits censor observation.
+
+The naive forecast compounds the training default fraction. Binary logistic hazards censor paid loans. Multinomial hazards allow competing paid exits. Inverse censor-survival weights recover observed incidence under the censoring assumptions. Paid exits fix subsequent default at zero.
+
+{\small\textbf{Table 5. E05. Pooled cumulative default and competing-model Brier score}\par\smallskip\renewcommand{\arraystretch}{1.14}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
+
+Month & Observed & Naive & Net hazard & Competing & Brier\\\midrule
+
+12 & 0.525\% & 0.226\% & 0.233\% & 0.222\% & 0.005219\\
+
+24 & 1.289\% & 0.451\% & 0.635\% & 0.585\% & 0.012653\\
+
+36 & 2.165\% & 0.676\% & 1.417\% & 1.207\% & 0.020926\\
+
+\bottomrule\end{tabular*}\par}
+
+\medskip\par\includegraphics[width=\linewidth]{figures/e05.pdf}\par{\small\itshape Figure 5. Cumulative incidence by horizon in E05.\par}
+
+At month 36 the competing model predicts 1.02\% against 1.09\% observed in 2021 and 1.39\% against 3.26\% in 2022. Predicted paid exits in 2022 reach 25.34\% against 14.00\% observed. Excess predicted exits deplete the risk set, although this comparison cannot separate that mechanism from default hazard error.
+
+\clearpage
+
+\section*{\color{ink}4.6. Model rankings depend on the evaluated labels}
+
+E13 reconstructs 19,787 historical workouts before January 2022. Within entry balance bands, the survival estimator weights each resolved severity by preceding survival divided by the risk set, then normalises by event mass through month 36. The two-part specification separates other exits and combines cure and liquidation severities. It excludes fallback cures from cure severity but retains them for incidence.
+
+{\small\textbf{Table 6. E13. MAE through month 36 by evaluation sample}\par\smallskip\renewcommand{\arraystretch}{1.14}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
+
+Cohort & Fallback & Resolved & Archived & Survival & Two-part\\\midrule
+
+Mature & Included & 2,331 & 0.424 & 0.365 & 0.711\\
+
+Mature & Excluded & 551 & 0.565 & 0.652 & 0.205\\
+
+Immature & Included & 4,890 & 0.414 & 0.347 & 0.744\\
+
+Immature & Excluded & 947 & 0.544 & 0.626 & 0.224\\
+
+\bottomrule\end{tabular*}\par}
+
+\medskip\par\includegraphics[width=\linewidth]{figures/e13.pdf}\par{\small\itshape Figure 6. E13 recorded targets and forecasts including fallback zeros.\par}
+
+On mature recorded outcomes, survival minus archived MAE is \ensuremath{-}0.0581 (95\% CI [\ensuremath{-}0.0619, \ensuremath{-}0.0543]). Removing 1,780 fallback cures reverses that ordering and places the two-part model first. The exclusion selects a different mix of exits. Unflagged training cure means exceed 99\% in both bands, a warning against extrapolating the selected model to all cures.
+
+\clearpage
+
+\section*{\color{ink}4.7. Identification after enforcing unique ownership}
+
+E16 retains 11,667 terminal assignments without a duplicate. It separately counts 22 loss records beyond month 60, all outside OOT. Evidence requires reported actual loss and numeric sale, mortgage insurance and other recovery amounts. A zero recovery differs from zero loss. An absent cost still follows the archived cost convention.
+
+{\small\textbf{Table 7. E16. Resolved entries and unrestricted missing-outcome bounds}\par\smallskip\renewcommand{\arraystretch}{1.14}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
+
+OOT group & Supported / total & Recorded & LGD bounds & O/E bounds\\\midrule
+
+All & 248 / 7,233 & 18.17\% & 0.78–97.36\% & 0.020–2.538\\
+
+Mature & 80 / 2,343 & 21.22\% & 0.78–97.37\% & 0.021–2.553\\
+
+Immature & 168 / 4,890 & 16.71\% & 0.79–97.35\% & 0.020–2.532\\
+
+\bottomrule\end{tabular*}\par}
+
+\medskip\par\includegraphics[width=\linewidth]{figures/e16.pdf}\par{\small\itshape Figure 7. E16 identification limits and truncated recorded outcomes.\par}
+
+Mature coverage is 3.41\%. The supported mean of 22.93\% is identified under the recorded convention for those 80 episodes. For the entire mature resolved sample, both overprediction and underprediction remain compatible with the evidence.
+
+The mature denominator includes 12 resolutions after month 36 excluded from E13. Another 16 episodes remained open. Requiring 36 surviving monthly observations would remove early exits and change the question again.
+
+\clearpage
+
+\section*{\color{ink}4.8. Artificial truncation on fixed mature entries}
+
+E16 masks reports after each landmark, recalculates cure and severity and compares against full histories on 2,343 resolved entries across 2,205 loans. The recorded scenario assigns zero to cases still open at the landmark. Only 26 supported outcomes were visible at month 12 and 56 at month 24.
+
+{\small\textbf{Table 8. E16. Landmark minus full outcome with loan-clustered 95\% intervals}\par\smallskip\renewcommand{\arraystretch}{1.14}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}\toprule
+
+Measure & 12 months & 24 months\\\midrule
+
+Mean LGD (pp) & \ensuremath{-}8.94 [\ensuremath{-}10.07, \ensuremath{-}7.81] & \ensuremath{-}4.31 [\ensuremath{-}5.12, \ensuremath{-}3.50]\\
+
+O/E & \ensuremath{-}0.234 [\ensuremath{-}0.264, \ensuremath{-}0.205] & \ensuremath{-}0.113 [\ensuremath{-}0.134, \ensuremath{-}0.092]\\
+
+MAE (pp) & \ensuremath{-}1.56 [\ensuremath{-}1.85, \ensuremath{-}1.28] & \ensuremath{-}0.76 [\ensuremath{-}0.97, \ensuremath{-}0.55]\\
+
+RMSE (pp) & \ensuremath{-}2.03 [\ensuremath{-}2.34, \ensuremath{-}1.72] & \ensuremath{-}0.99 [\ensuremath{-}1.21, \ensuremath{-}0.76]\\
+
+\bottomrule\end{tabular*}\par}
+
+At month 24, assigning zero to all unsupported outcomes at both dates instead yields an MAE change of +0.17 points [0.09, 0.26]. Assigning one yields +0.42 points [0.25, 0.60]. These are sensitivity scenarios. They do not bound nonlinear errors. A narrow sampling interval around the recorded contrast cannot resolve the change in sign.
+
+\section*{\color{ink}5. Discussion and model governance}
+
+E03 and E16 illustrate how a convincing calibration diagnosis can rest on a fragile assumption. E03 varies missing resolutions alone. E16 also challenges amounts on closed cases and changes the episode clock and attribution. The wider set cannot be attributed solely to censoring.
+
+A validation team should retain separate fields for status, terminal owner, presence of each recovery component and the distinction between a reported and substituted zero. Reconcile signed amounts against dated settlements before setting tolerances for calibration. For PD, check both exit curves by cohort before extending the forecast horizon.
+
+E08 remains BLOCKED. None of these comparisons justifies changing production targets, replacing the archived forecasts or transferring an estimated severity difference into ECL.
+
+\clearpage
+
+\section*{\color{ink}6. Limitations}
+
+Servicing months proxy availability. A terminal report may incorporate later revisions and aggregate receipts received at different dates. Without a transaction ledger, the audit cannot recover true payment dates or determine incremental costs after cure. Attribution to the latest episode is a reproducible convention that can still misallocate an earlier expense.
+
+The unit interval applies to clipped severity. Uncapped economic losses could fall outside it. The support screen may exclude valid administrative closures and still miss expenses on supported cases. Missingness may depend on the resolution path, so observed-only averages cannot be transported without assumptions.
+
+The lifetime analysis spans two evaluated cohorts and ends at month 36. A pooled score can hide concentrated underprediction in a later cohort. Dependence within macroeconomic periods remains outside loan-level intervals. US servicing evidence provides no estimate of Australian portfolio performance.
+
+\section*{\color{ink}7. Conclusions and future research}
+
+The practical result is a change in the order of validation. First establish which event closed the workout. Next trace amounts to that event. Only then assess whether the forecast missed its target. Here, resolving duplicates was feasible, but only a small share of mature entries had the evidence needed for a supported target.
+
+A useful next study would reconcile a stratified sample of cures and liquidations to settlement records, retaining the sampling probabilities. Separate adjudicated zeros from incomplete reports and compare the resulting bounds with the unrestricted interval. Repeating the truncation exercise on that sample would isolate the effect of late information more convincingly.
+
+For lifetime PD, hold one hazard fixed while recalibrating the other on earlier cohorts. Evaluate both predicted exit shares on newly observed cohorts. That design could distinguish a depleted risk set from a default intensity error without assuming that the two mechanisms transfer together.
+
+\clearpage
+
+\section*{\color{ink}References}
+
+\begingroup\raggedright\everypar{\hangindent=0.5in}\parskip=0pt\linespread{1.65}\selectfont
+
+\nocite{*}\bibliographystyle{paperapa}\bibliography{references}\par\endgroup
+
+\section*{\color{ink}Appendix. Reproducibility}
+
+From the repository root, verify sources.sha256 before building. It covers the Markdown, LaTeX, bibliography, converted figures, research review, cited experiment reports, aggregate tables, original graphics and input manifests. The compiled paper is a build product. Run the following in a disposable copy to isolate auxiliary files.
+
+\begin{verbatim}
+shasum -a 256 -c papers/wp2/sources.sha256
+cd papers/wp2
+pdflatex -halt-on-error working_paper_2.tex
+bibtex working_paper_2
+pdflatex -halt-on-error working_paper_2.tex
+pdflatex -halt-on-error working_paper_2.tex
+\end{verbatim}
+
+\end{document}
