@@ -96,3 +96,9 @@
 - [E15](e15_report.md) reproduced 75 E06/E14 base forecasts. Ridge and dynamic forecasts exceeded 99% in December 2020. The fallback flagged 16 of 25 origins and forecast 0.6112% that December. Pooled RMSE was 134.6054 bp versus 134.6209 bp for history. Directional accuracy fell from 64% to 52%.
 - All six methods satisfied weak ordering. The fallback had 23 strictly ordered quarters. Retain diagnostic status given limited history, revised FRED data and mixed regime results.
 - All five hashes matched across 0.441 and 0.506 second runs. Ruff passed and 224 tests passed with 16 warnings. No integration into ECL.
+
+### Working Paper 1 | Probability calibration and interpretable learning under temporal shift
+
+- Prepared the [manuscript](working_paper_1_draft.md), [LaTeX source](../papers/wp1/working_paper_1.tex), APA references and [14-page article](../papers/wp1/working_paper_1.pdf) from E01, E02, E04, E09, E11 and E12 at 28b2641. E01 uses methodology.md. E08 remains blocked.
+- Checked 28 aggregate source files against the new checksum list. E04, E09, E11 and E12 also matched their archived output digests. E01 and E02 have input provenance only. No empirical reruns or model changes.
+- Verified a clean pdfLaTeX and BibTeX build with six vector figures. Ruff passed and 224 tests passed with 16 warnings.
