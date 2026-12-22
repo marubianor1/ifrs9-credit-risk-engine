@@ -41,3 +41,8 @@
 
 - Trained three diagnostic models on 191,062 mature observations. Spline logistic reduced Brier by 0.000347 on 101,435 retrospective OOT snapshots but still overpredicted. Boosting had the highest rank stability. See [E04](e04_report.md).
 - Five hashes matched (21.188 and 20.620 seconds). Ruff passed. 183 tests passed with 16 warnings. No model promotion.
+
+### E06 | Expanding macro forecasts
+
+- Refit the mean, Vasicek and satellite models at 25 origins using mature targets and a 90-day macro delay proxy. Normalized timestamp units before as-of alignment. The mean had lowest RMSE. December 2020 accounted for 99.54% of Vasicek squared error. [E06](e06_report.md) documents revision and extrapolation risk.
+- Four checksums matched (0.341 and 0.312 seconds). Ruff passed. 186 tests passed with 16 warnings including two pandas future warnings from synthetic E03D fixtures. No model or ECL changes.

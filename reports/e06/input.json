@@ -1,0 +1,40 @@
+{
+  "code_sha256": "f22bef23bab4ed379e0f93b1c34d3744737c69934ab19a73f174009f3b60b20e",
+  "config": {
+    "first_origin": "2019-03-01",
+    "last_origin": "2025-03-01",
+    "macro": "artifacts/forward_looking/forward_looking_pd_behavioural_qe_v1/macro_quarterly.csv",
+    "outcomes_through": "2026-03-01",
+    "publication_days": 90,
+    "seed": 20261222,
+    "settings": "config/forward_looking.yaml",
+    "source": "artifacts/pd/pd_behavioural_qe_v1/pd_predictions.parquet",
+    "version": 1
+  },
+  "config_sha256": "3ca2a24e39e9085e3200b78e8d0448d181df1d4f5f645a20175bdcdb776f0474",
+  "duckdb_settings": {
+    "memory_limit": "512MB",
+    "threads": 1
+  },
+  "helper_sha256": "a056350ba3a25588260b47f31d5a94e1317c55d615ae3a32a09f035989f98a40",
+  "input_sha256": {
+    "artifacts/forward_looking/forward_looking_pd_behavioural_qe_v1/macro_quarterly.csv": "ffbc334c3cd845fe00825fb2a29e85a7956dcb504c47f03fa253c0ce9cfbfd8f",
+    "artifacts/pd/pd_behavioural_qe_v1/pd_predictions.parquet": "480b989fd0fd7b1e515d1fc4f1a5219eda11afb710be7881d8457e7826c423cb",
+    "config/forward_looking.yaml": "9e41069e0f20bd90ff5a6db835c3fd4b81a74b60c901fd34f9156d4a2f069318",
+    "poetry.lock": "3a9e7c6cfeb6c74343bfd5bd31ec0d8e8abbd559a009381072ae5f149c819691",
+    "src/ifrs9/macro/config.py": "79531bf9852ef9ec3ad136ddd41c47063cf12a453088855dab638822a2941b06",
+    "src/ifrs9/macro/forward_looking.py": "45380ffa4b2426270feb2051236aaab1403f416ae7d6a5204ab0c42cd5b61573"
+  },
+  "output_sha256": {
+    "macro_forecast_comparison.svg": "0e183f5aea426ab96c69e8af46d353eb82226c0bf93f6a0d2d76519018eea3e3",
+    "macro_rolling_eval.csv": "e8434b5eee13f89b6badb7aa52067d82882f2ba537cc0b459681a308c31690b8",
+    "scenario_sensitivity.csv": "1a0399cbc1adb045bd902f5303c46cc8e3b2420559c5dd0b12a8a85527e9ce7b"
+  },
+  "python": "3.11.4",
+  "sklearn": "1.9.1",
+  "versions": {
+    "duckdb": "1.5.5",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3"
+  }
+}

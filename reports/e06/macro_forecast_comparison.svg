@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="440" viewBox="0 0 1100 440" role="img">
+<title>Rolling forecasts of 12-month default rates</title><rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" font-size="15" fill="#19344d">
+<text x="30" y="42" font-size="25" font-weight="bold">Rolling forecasts of 12-month default rates</text>
+<text x="30" y="74">Quarterly origins · March 2019 to March 2025 · basis points · bars show magnitudes</text>
+<text x="30" y="125" font-size="18">Forecast RMSE</text>
+<text x="30" y="186.0">Historical mean</text>
+<rect x="190" y="170.0" width="15.904" height="21" fill="#285979"/>
+<text x="215.904" y="186.0">134.62</text>
+<text x="30" y="264.3333333333333">Vasicek</text>
+<rect x="190" y="248.33333333333331" width="235.000" height="21" fill="#007568"/>
+<text x="435.000" y="264.3333333333333">1989.12</text>
+<text x="30" y="342.66666666666663">Satellite</text>
+<rect x="190" y="326.66666666666663" width="16.039" height="21" fill="#007568"/>
+<text x="216.039" y="342.66666666666663">135.76</text>
+<text x="570" y="125" font-size="18">Average downside change</text>
+<text x="570" y="186.0">Historical mean</text>
+<rect x="730" y="170.0" width="0.000" height="21" fill="#285979"/>
+<text x="740.000" y="186.0">+0.00</text>
+<text x="570" y="264.3333333333333">Vasicek</text>
+<rect x="730" y="248.33333333333331" width="235.000" height="21" fill="#007568"/>
+<text x="975.000" y="264.3333333333333">+271.87</text>
+<text x="570" y="342.66666666666663">Satellite</text>
+<rect x="730" y="326.66666666666663" width="6.874" height="21" fill="#007568"/>
+<text x="746.874" y="342.66666666666663">+7.95</text>
+</g></svg>

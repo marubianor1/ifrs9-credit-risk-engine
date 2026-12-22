@@ -149,3 +149,11 @@ reports/e04/*
 !reports/e04/explanation_stability.csv
 !reports/e04/input.json
 !reports/e04/e04_performance_and_xai.svg
+
+# E06 rolling forecasts
+!reports/e06/
+reports/e06/*
+!reports/e06/macro_rolling_eval.csv
+!reports/e06/scenario_sensitivity.csv
+!reports/e06/input.json
+!reports/e06/macro_forecast_comparison.svg
