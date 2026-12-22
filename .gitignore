@@ -232,3 +232,10 @@ reports/e15/*
 !reports/e15/scenario_ordering_summary.csv
 !reports/e15/input.json
 !reports/e15/e15_macro_index_diagnostic.svg
+
+# Aggregate E16 research tables
+!reports/e16/
+reports/e16/*
+!reports/e16/*.csv
+!reports/e16/input.json
+!reports/e16/e16_lgd_identification.svg

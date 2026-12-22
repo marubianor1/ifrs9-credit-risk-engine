@@ -102,3 +102,7 @@
 - Prepared the [manuscript](working_paper_1_draft.md), [LaTeX source](../papers/wp1/working_paper_1.tex), APA references and [14-page article](../papers/wp1/working_paper_1.pdf) from E01, E02, E04, E09, E11 and E12 at 28b2641. E01 uses methodology.md. E08 remains blocked.
 - Checked 28 aggregate source files against the new checksum list. E04, E09, E11 and E12 also matched their archived output digests. E01 and E02 have input provenance only. No empirical reruns or model changes.
 - Verified a clean pdfLaTeX and BibTeX build with six vector figures. Ruff passed and 224 tests passed with 16 warnings.
+
+## E16 — Recovery cash-flow identification and LGD target reconstruction
+
+[Report](e16_report.md) · [Evidence](../reports/e16/input.json). Strict three-month replay retained 11,667 unique terminal assignments. Only 80 of 2,343 mature resolved OOT entries had reported loss and complete recovery fields. Mean LGD bounds were 0.78–97.37%. The month-24 MAE change reversed from −0.76 percentage points under recorded targets with open cases set to zero to +0.17 under uniform zero completion of unsupported amounts. Seek settlement evidence before model replacement. No ECL integration. Two runs matched across five files, 228 tests passed and Ruff passed.

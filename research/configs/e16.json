@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "seed": 20261222,
+  "parent": "research/configs/e13.json",
+  "landmarks": [12, 24, 36],
+  "primary": "24-month minus full recorded MAE on fixed mature resolved OOT episodes, zero for still open as sensitivity only",
+  "support": "Require reported actual loss and all three dated numeric recovery fields. Retain E03C discounted target conventions.",
+  "missing": "Unit interval for unsupported outcomes. Zero and one completions are scenarios.",
+  "inference": "Episode weights, paired loan-clustered influence intervals conditional on cohort and frozen forecasts."
+}
