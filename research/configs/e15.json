@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "seed": 20261222,
+  "parent": "reports/e14/input.json",
+  "regime_start": "2022-01-01",
+  "features": {
+    "unemployment_rate_change": ["UNRATE", 1],
+    "house_price_index_yoy": ["CSUSHPINSA", -1],
+    "real_gdp_yoy": ["GDPC1", -1],
+    "mortgage_rate_change": ["MORTGAGE30US", 1]
+  },
+  "ridge": 0.5,
+  "epsilon": 0.000001,
+  "design": "Retrospective E06 origins. Nonnegative risk-oriented standardized ridge on logit rates with mean squared error and unpenalized intercept. Dynamic regression adds latest mature logit rate available at each historical origin.",
+  "support": "Maximum distance outside training minima and maxima in population SD units. At flagged origins cap inputs to those bounds and blend probabilities with index weight 1/(1+distance). Freeze base flag and weight under shocks.",
+  "evaluation": "Equal origins, directional changes from latest mature rate. Report December 2020 SSE share only where included. No tuning on the evaluation window."
+}

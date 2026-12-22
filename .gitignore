@@ -223,3 +223,12 @@ reports/e14/*
 !reports/e14/extreme_origin_decomposition.csv
 !reports/e14/input.json
 !reports/e14/e14_vasicek_diagnostic.svg
+
+# E15 aggregate macro diagnostics
+!reports/e15/
+reports/e15/*
+!reports/e15/macro_index_comparison.csv
+!reports/e15/predictor_support_audit.csv
+!reports/e15/scenario_ordering_summary.csv
+!reports/e15/input.json
+!reports/e15/e15_macro_index_diagnostic.svg

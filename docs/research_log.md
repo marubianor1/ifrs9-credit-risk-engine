@@ -90,3 +90,9 @@
 
 - [E14](e14_report.md) matched E06 across 25 origins. Unemployment change contributed −24.157 of the December 2020 forecast factor of −24.526. Changing correlation with full refitting left raw forecasts invariant. Best capped RMSE was 136.40 bp versus 134.62 bp for the historical mean.
 - Four hashes matched across 0.424 and 0.409 second runs. Ruff passed and 219 tests passed with 16 warnings. E08 remains blocked.
+
+### E15 | Supervised macro index and predictor support
+
+- [E15](e15_report.md) reproduced 75 E06/E14 base forecasts. Ridge and dynamic forecasts exceeded 99% in December 2020. The fallback flagged 16 of 25 origins and forecast 0.6112% that December. Pooled RMSE was 134.6054 bp versus 134.6209 bp for history. Directional accuracy fell from 64% to 52%.
+- All six methods satisfied weak ordering. The fallback had 23 strictly ordered quarters. Retain diagnostic status given limited history, revised FRED data and mixed regime results.
+- All five hashes matched across 0.441 and 0.506 second runs. Ruff passed and 224 tests passed with 16 warnings. No integration into ECL.
