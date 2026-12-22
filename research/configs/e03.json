@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "artifact_dir": "artifacts/lgd/lgd_v1_2",
+  "cutoff": "2026-03-01",
+  "maturity_months": [12, 24, 36, 60],
+  "primary_months": 36,
+  "split": "OOT"
+}

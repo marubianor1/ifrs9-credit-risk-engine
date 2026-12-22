@@ -105,3 +105,12 @@ reports/e02/*
 !reports/e02/loan_overlap_diagnostics.csv
 !reports/e02/input.json
 !reports/e02/calibration_drift.svg
+
+# E03 aggregate diagnostics
+!reports/e03/
+reports/e03/*
+!reports/e03/cohort_maturity_summary.csv
+!reports/e03/lgd_decomposition.csv
+!reports/e03/resolution_selection_diagnostics.csv
+!reports/e03/input.json
+!reports/e03/lgd_maturity_and_bias.svg
