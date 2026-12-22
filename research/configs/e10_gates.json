@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "seed": 20261222,
+  "evidence_revision": "06544c6",
+  "policy": "Proposed retrospective research screens. Require every gate to pass before independent E08 approval review.",
+  "components": {
+    "PD": [
+      ["PD01","E04 spline vs logistic Brier difference, upper 95% limit","lt",0],
+      ["PD02","E04 spline pooled observed / expected","between",[0.9,1.1]],
+      ["PD03","E04 spline joint calibration slope","between",[0.9,1.1]],
+      ["PD04","E09 spline AUROC drop under 30% missing cells","le",0.02]
+    ],
+    "Lifetime PD": [
+      ["LT01","Worst absolute O/E deviation from one across both cohorts at 12, 24 and 36 months, competing model","le",0.2],
+      ["LT02","Worst absolute 36-month prepayment rate error across cohorts","le",0.05],
+      ["LT03","Pooled checkpoints with competing Brier below naive, of three","eq",3]
+    ],
+    "LGD": [
+      ["LG01","Archived resolved OOT observed / expected","between",[0.9,1.1]],
+      ["LG02","Excess terminal uses under strict three-month probation before reassignment","eq",0],
+      ["LG03","Archived OOT zero fallbacks with nonzero monthly modification signal","eq",0],
+      ["LG04","Maximum excess uses across three E03D alternatives","eq",0]
+    ],
+    "EAD": [
+      ["EA01","Contractual / current balance pooled MAE ratio","le",1],
+      ["EA02","Contractual / current balance pooled RMSE ratio","le",1],
+      ["EA03","Horizon by LTV cells with contractual MAE no worse than current balance, of 25","eq",25]
+    ],
+    "SICR": [
+      ["SI01","Quarterly stage replays with a baseline allocation change","eq",0],
+      ["SI02","Maximum pooled reassignment share at 1.9x or 2.1x","le",0.005],
+      ["SI03","Distinct reporting endpoints with migration results for Jan 2022 through Mar 2025, of 39","eq",39]
+    ],
+    "Macroeconomics": [
+      ["MA01","Vasicek / historical mean rolling RMSE","le",1],
+      ["MA02","Vasicek origins with weak scenario ordering, of 25","eq",25],
+      ["MA03","Satellite / historical mean rolling RMSE","le",1],
+      ["MA04","Satellite origins with weak scenario ordering, of 25","eq",25],
+      ["MA05","Origins with documented as-released vintage identifiers, of 25","eq",25]
+    ],
+    "AI Reporting Guardrails": [
+      ["AI01","Invalid narratives flagged by existing generator, of eight","eq",8],
+      ["AI02","Invalid narratives returned by existing generator","eq",0],
+      ["AI03","Valid controls returned unflagged, of two","eq",2]
+    ]
+  },
+  "legacy_csv_sha256": {
+    "reports/e01/results.csv": "b278ef8e905c6ffe414528665945b5d862f33dde18fb58ae143fa049b5e5a1d7",
+    "reports/e02/loan_overlap_diagnostics.csv": "af3df85dd40ad11c1c67ccc4484cc2fc11cd90bd13f152f80aff4a3daa55e94d",
+    "reports/e02/results_by_origin.csv": "d80b5662573c8075cc1e76503986fdd7011559bd1e16ddb24744b5846f6a5556",
+    "reports/e02/results_overall.csv": "d1e2846d2898c65cd7d662408bcc123d83eaafd11935d08243f38bd5528c6576"
+  },
+  "manifest_sha256": {
+    "e01": "fedd32284dcdda55da6023a9f50a19fc7094b0a21db0c19f3a0901b13b7c5f7b",
+    "e02": "656a398bb2ea7598db77bc265a74fcc05081f6c9374fb04c542d4d28e2940474",
+    "e03": "af4ca62c36b3cc6a29b4e5a3854b1c4715b0fe10fb499604832d6efb20bc0c3a",
+    "e03b": "156f29c07d5edcb6fa456d0ece67ffcda72e8198120ed50e7a2da5578216b014",
+    "e03c": "9467424aafc339b7dce2944e8e04b62d87b9c59fbae718341c00831b4f006686",
+    "e03d": "16846ae8fa65ce1800454158da9b8a875452c57622e2e6c35c51328105fca912",
+    "e04": "ed792e805592a5727cfaa4af845fca94bb79abd22f4e83c5b380b5e31001a5eb",
+    "e05": "e2970e509768a547894555cbdb94faca30bd3ffc9c511887aadd7566da00f266",
+    "e06": "a4b164b2ea16303a3452c56a9f5ffe055222dc49a33f9bbd258b9465410983f5",
+    "e07": "d03da8ffb861d53b3623ea1a6d2c0bb0cc4e1ee50de115a70e03be6da5815b34",
+    "e09": "4673dfe75c96d9de4cf917110f927d11a9a4a18844549f4192a4a4a2502a544f"
+  }
+}

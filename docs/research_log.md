@@ -62,3 +62,9 @@
 - Reproduced both clean E04 baselines. Spline AUROC fell to 0.7996 under 30% masking. At 5% clean referral the variance proxy captured 42.57% of squared error. No analyst performance was assumed.
 - Existing generation warned on three of eight invalid claims and returned all eight. A research-only two-template rule withheld all eight. [E09](e09_report.md) records the unresolved display and export risk.
 - Five hashes matched (8.363 and 7.503 seconds). Ruff passed. 195 tests passed with 16 warnings. No production or ECL changes.
+
+### E10 | Integrated validation gates and research synthesis
+
+- Read 11 studies through 06544c6, using methodology.md for E01. E08 remains conditional. Verified nine output manifests and pinned the four E01/E02 CSVs separately. Created a [research synthesis](e10_synthesis_report.md) and three provisional paper directions.
+- Proposed 25 retrospective checks. Ten passed and 15 failed, including two evidence coverage gaps. Every component has an open issue. E08 remains blocked for approval review.
+- A draft comparison crossed a formatting and label edit. After freezing code and config, both CLI runs and two isolated replays produced identical hashes for all three outputs. Ruff passed and 199 tests passed with 16 warnings. No financial or data artifacts were changed.
