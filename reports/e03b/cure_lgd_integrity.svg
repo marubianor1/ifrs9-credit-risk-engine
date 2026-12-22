@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="442" viewBox="0 0 1040 442" role="img">
+<title>Post-cure terminal lags and LGD target sensitivity</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" font-size="15" fill="#163047">
+<text x="35" y="40" font-size="24" font-weight="bold">Cure timing and LGD</text>
+<text x="35" y="84" font-size="18">A   Months from cure to terminal record</text>
+<text x="552" y="84" font-size="18">B   Mean LGD on matched chains</text>
+<path d="M80 332h400" stroke="#cbd7e1"/>
+<text x="71" y="337" text-anchor="end">0</text>
+<path d="M80 281h400" stroke="#cbd7e1"/>
+<text x="71" y="286" text-anchor="end">60</text>
+<path d="M80 230h400" stroke="#cbd7e1"/>
+<text x="71" y="235" text-anchor="end">120</text>
+<path d="M80 179h400" stroke="#cbd7e1"/>
+<text x="71" y="184" text-anchor="end">180</text>
+<path d="M80 128h400" stroke="#cbd7e1"/>
+<text x="71" y="133" text-anchor="end">240</text>
+<rect x="89.33333333333334" y="282.70" width="48" height="49.30" fill="#335879"/>
+<text x="113.33333333333334" y="274.70" text-anchor="middle">58</text>
+<text x="113.33333333333334" y="356" font-size="14" text-anchor="middle">(0,3]</text>
+<rect x="156.0" y="268.25" width="48" height="63.75" fill="#335879"/>
+<text x="180.0" y="260.25" text-anchor="middle">75</text>
+<text x="180.0" y="356" font-size="14" text-anchor="middle">(3,6]</text>
+<rect x="222.66666666666666" y="215.55" width="48" height="116.45" fill="#335879"/>
+<text x="246.66666666666666" y="207.55" text-anchor="middle">137</text>
+<text x="246.66666666666666" y="356" font-size="14" text-anchor="middle">(6,12]</text>
+<rect x="289.33333333333337" y="154.35" width="48" height="177.65" fill="#335879"/>
+<text x="313.33333333333337" y="146.35" text-anchor="middle">209</text>
+<text x="313.33333333333337" y="356" font-size="14" text-anchor="middle">(12,24]</text>
+<rect x="356.0" y="232.55" width="48" height="99.45" fill="#335879"/>
+<text x="380.0" y="224.55" text-anchor="middle">117</text>
+<text x="380.0" y="356" font-size="14" text-anchor="middle">(24,36]</text>
+<rect x="422.6666666666667" y="320.10" width="48" height="11.90" fill="#335879"/>
+<text x="446.6666666666667" y="312.10" text-anchor="middle">14</text>
+<text x="446.6666666666667" y="356" font-size="14" text-anchor="middle">(36,60]</text>
+<path d="M595 332h400" stroke="#cbd7e1"/>
+<text x="586" y="337" text-anchor="end">0%</text>
+<path d="M595 281h400" stroke="#cbd7e1"/>
+<text x="586" y="286" text-anchor="end">11%</text>
+<path d="M595 230h400" stroke="#cbd7e1"/>
+<text x="586" y="235" text-anchor="end">21%</text>
+<path d="M595 179h400" stroke="#cbd7e1"/>
+<text x="586" y="184" text-anchor="end">32%</text>
+<path d="M595 128h400" stroke="#cbd7e1"/>
+<text x="586" y="133" text-anchor="end">43%</text>
+<rect x="637.6666666666666" y="205.75" width="48" height="126.25" fill="#00746b"/>
+<text x="661.6666666666666" y="197.75" text-anchor="middle">26.36%</text>
+<text x="661.6666666666666" y="356" font-size="14" text-anchor="middle">Archived</text>
+<rect x="771.0" y="243.51" width="48" height="88.49" fill="#00746b"/>
+<text x="795.0" y="235.51" text-anchor="middle">18.48%</text>
+<text x="795.0" y="356" font-size="14" text-anchor="middle">Truncated</text>
+<rect x="904.3333333333333" y="227.76" width="48" height="104.24" fill="#00746b"/>
+<text x="928.3333333333333" y="219.76" text-anchor="middle">21.76%</text>
+<text x="928.3333333333333" y="356" font-size="14" text-anchor="middle">Consolidated</text>
+<path d="M595 146.55h400" stroke="#b44916" stroke-width="2" stroke-dasharray="6 3"/>
+<text x="80" y="405">Positive-loss cures · n = 610</text>
+<text x="595" y="405">n = 3,856 · dashed line = frozen prediction (38.72%)</text>
+</g></svg>

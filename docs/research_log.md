@@ -18,3 +18,10 @@
 - Completed the [E03 retrospective diagnostic](e03_report.md). A 36-month follow-up restriction reduced bias by 5.35 pp while MAE and RMSE rose. No OOT default reached 60 months. Cure severity contributed +19.16 pp to full resolved bias. The all-episode upper bound was 23.97% against 38.33% predicted.
 - Flagged later terminals on 610 of 634 positive-loss cures for source reconciliation. No model fit, promotion or ECL integration.
 - Two executions took 0.189 and 0.182 seconds and matched SHA-256 checksums for all five exports. Ruff passed and the full suite passed (170 tests, 14 warnings).
+
+### E03B | Cure target integrity and cash-flow attribution
+
+- Verified clean ff62352 and traced cure streaks, terminal selection, cash-flow attribution and fallback. Reconciled the episode archive with 15 Silver performance partitions. Across 6,439 OOT cures only two of the three months ending at cure met non-default criteria. The historical row number includes the default row.
+- Of 610 later positive cure assignments, 277 share a terminal with a subsequent default. None of the 5,804 fallback zeros had an explicit reported loss amount. Monthly modification costs occurred in 2,929. See [E03B](e03b_report.md) for attribution limits.
+- Truncation lowered resolved OOT mean LGD by 7.45 pp. The 12-month consolidation proxy lowered matched-chain LGD by 4.60 pp versus archived. No target overwrite, model change or ECL integration. Recommend an isolated probation replay.
+- Runs took 1.139 and 1.151 seconds. Five SHA-256 checksums matched. Ruff passed. Full suite passed with 174 tests and 14 warnings.

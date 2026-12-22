@@ -114,3 +114,12 @@ reports/e03/*
 !reports/e03/resolution_selection_diagnostics.csv
 !reports/e03/input.json
 !reports/e03/lgd_maturity_and_bias.svg
+
+# E03B aggregated forensic audit
+!reports/e03b/
+reports/e03b/*
+!reports/e03b/post_cure_reconciliation.csv
+!reports/e03b/redefault_duplication_diagnostics.csv
+!reports/e03b/target_sensitivity_comparison.csv
+!reports/e03b/input.json
+!reports/e03b/cure_lgd_integrity.svg
