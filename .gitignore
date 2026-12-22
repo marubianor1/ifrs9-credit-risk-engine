@@ -131,3 +131,12 @@ reports/e03c/*
 !reports/e03c/redefault_and_duplication_comparison.csv
 !reports/e03c/input.json
 !reports/e03c/probation_robustness.svg
+
+# E03D aggregate outputs
+!reports/e03d/
+reports/e03d/*
+!reports/e03d/attribution_rules_summary.csv
+!reports/e03d/matched_sample_comparison.csv
+!reports/e03d/cash_flow_uniqueness_audit.csv
+!reports/e03d/input.json
+!reports/e03d/attribution_robustness.svg

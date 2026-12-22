@@ -1,0 +1,5 @@
+{
+ "version": 1, "seed": 20261222,
+ "parent": "research/configs/e03c.json",
+ "rule": "strict_3m", "episodes": 30897, "repeats": 2043
+}
