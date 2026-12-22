@@ -233,6 +233,9 @@ reports/e15/*
 !reports/e15/input.json
 !reports/e15/e15_macro_index_diagnostic.svg
 
+# Public literature metadata only
+!docs/research/literature_matrix.csv
+
 # Aggregate E16 research tables
 !reports/e16/
 reports/e16/*

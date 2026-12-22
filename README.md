@@ -4,6 +4,8 @@ Economic shifts can leave borrower rankings intact while materially changing the
 
 ## Research questions and evidence
 
+Start with the [2023–2026 research guide](docs/research/README.md) and [prioritised roadmap](docs/research/research_roadmap.md). Before introducing a method, cite the relevant evidence and update the [literature matrix](docs/research/literature_matrix.csv). Preserve frozen baselines, run controlled experiments under the [design protocol](docs/research/experimental_design.md), log decisions and distinguish experimental results from independently validated models.
+
 Does recalibration transfer across economic periods? When do flexible models justify their additional complexity? How do uncertainty and temporal drift propagate into staging and discounted losses?
 
 **E01 completed · retrospective behavioural PD study.** A paired comparison on 362,695 Freddie Mac loans accounts for repeated quarterly observations within loans. From March 2022 through March 2025, the observed 12-month default rate was 0.607%.
