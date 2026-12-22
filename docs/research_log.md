@@ -74,3 +74,9 @@
 - Fixed the local protocol before evaluation on 04b6b04. Reproduced E04 frozen baselines and used maturity-purged historical scores across 13 retrospective origins.
 - Rolling intercept versus frozen spline reduced Brier by 0.000275 and log loss by 0.003611. Both membership groups improved. The Brier contrast between groups remained inconclusive. See the [study](e11_report.md) and [working paper outline](working_paper_1_outline.md).
 - After a Ruff generator-expression fix, both runs matched all five SHA-256 hashes (8.672 and 8.106 seconds). Ruff passed and 203 tests passed with 16 warnings. E08 remains blocked.
+
+### E12 | Multi-period PD backtesting, temporal dependence and equivalence
+
+- Replayed E11 at f26a7f3 and matched quarterly losses and archived paired intervals. Recorded the existing [methodological review](adsfcr_gap_analysis.md) alongside an independent [E12 implementation and report](e12_report.md).
+- All 18 moving-block intervals against frozen references excluded zero. For rolling intercept versus frozen spline the HAC estimates correspond to 5.99 effective Brier origins and 5.31 log loss origins. Both approximate TOST checks supported equivalence to rolling Platt under research margins. Only 13 retrospective quarters were available.
+- Two runs matched all five SHA-256 hashes (7.870 and 6.913 seconds). Ruff passed. 211 tests passed with 16 warnings. E08 remains blocked.

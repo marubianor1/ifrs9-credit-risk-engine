@@ -198,3 +198,12 @@ reports/e11/*
 !reports/e11/loan_disjoint_sensitivity.csv
 !reports/e11/input.json
 !reports/e11/e11_spline_recalibration.svg
+
+# E12 aggregate inference only
+!reports/e12/
+reports/e12/*
+!reports/e12/temporal_dependence_diagnostics.csv
+!reports/e12/block_bootstrap_cis.csv
+!reports/e12/tost_equivalence.csv
+!reports/e12/input.json
+!reports/e12/e12_inference_comparison.svg

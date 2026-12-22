@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="590" role="img">
+<title>Quarterly block and loan intervals for E11 loss differences</title>
+<rect width="100%" height="100%" fill="white"/>
+<g fill="#173650" font-family="Arial,sans-serif" font-size="14">
+<text x="24" y="35" font-size="23">Paired loss differences with 95% intervals</text>
+<text x="24" y="62">Negative favours first · units 0.0001 · separate scales</text>
+<text x="258" y="95" font-size="18">Brier</text>
+<path d="M258.0 108v440" stroke="#dde4e9"/>
+<text x="258.0" y="573" text-anchor="middle">-11.4</text>
+<path d="M333.8928571428571 108v440" stroke="#dde4e9"/>
+<text x="333.8928571428571" y="573" text-anchor="middle">-8.6</text>
+<path d="M409.7857142857143 108v440" stroke="#dde4e9"/>
+<text x="409.7857142857143" y="573" text-anchor="middle">-5.7</text>
+<path d="M485.67857142857144 108v440" stroke="#dde4e9"/>
+<text x="485.67857142857144" y="573" text-anchor="middle">-2.9</text>
+<path d="M561.5714285714286 108v440" stroke="#7f8993"/>
+<text x="561.5714285714286" y="573" text-anchor="middle">0.0</text>
+<text x="24" y="125" font-weight="bold">Intercept vs frozen spline</text>
+<text x="42" y="146">Loan</text>
+<path d="M457.03641956120975 142H519.9492425409867" stroke="#a6471c" stroke-width="3"/>
+<circle cx="488.4928310510982" cy="142" r="4" fill="#a6471c"/>
+<text x="42" y="165">2 quarters</text>
+<path d="M446.0207543841951 161H534.310626196753" stroke="#086e6c" stroke-width="3"/>
+<circle cx="488.4928310510982" cy="161" r="4" fill="#086e6c"/>
+<text x="42" y="184">3 quarters</text>
+<path d="M452.2882704809342 180H540.552550846028" stroke="#086e6c" stroke-width="3"/>
+<circle cx="488.4928310510982" cy="180" r="4" fill="#086e6c"/>
+<text x="42" y="203">4 quarters</text>
+<path d="M453.84909437089146 199H544.8304593607281" stroke="#086e6c" stroke-width="3"/>
+<circle cx="488.4928310510982" cy="199" r="4" fill="#086e6c"/>
+<text x="24" y="235" font-weight="bold">Platt vs frozen spline</text>
+<text x="42" y="256">Loan</text>
+<path d="M463.00870650297895 252H513.8008526020601" stroke="#a6471c" stroke-width="3"/>
+<circle cx="488.4047795525196" cy="252" r="4" fill="#a6471c"/>
+<text x="42" y="275">2 quarters</text>
+<path d="M448.68324762812017 271H530.9496094013582" stroke="#086e6c" stroke-width="3"/>
+<circle cx="488.4047795525196" cy="271" r="4" fill="#086e6c"/>
+<text x="42" y="294">3 quarters</text>
+<path d="M453.2893288347518 290H536.3582973133173" stroke="#086e6c" stroke-width="3"/>
+<circle cx="488.4047795525196" cy="290" r="4" fill="#086e6c"/>
+<text x="42" y="313">4 quarters</text>
+<path d="M454.8133242900642 309H539.8564311522417" stroke="#086e6c" stroke-width="3"/>
+<circle cx="488.4047795525196" cy="309" r="4" fill="#086e6c"/>
+<text x="24" y="345" font-weight="bold">Intercept vs logistic</text>
+<text x="42" y="366">Loan</text>
+<path d="M350.05414380606965 362H442.14760713093193" stroke="#a6471c" stroke-width="3"/>
+<circle cx="396.10087546850076" cy="362" r="4" fill="#a6471c"/>
+<text x="42" y="385">2 quarters</text>
+<path d="M280.4867724867725 381H522.6398934885235" stroke="#086e6c" stroke-width="3"/>
+<circle cx="396.10087546850076" cy="381" r="4" fill="#086e6c"/>
+<text x="42" y="404">3 quarters</text>
+<path d="M286.9905466319767 400H541.8713524098746" stroke="#086e6c" stroke-width="3"/>
+<circle cx="396.10087546850076" cy="400" r="4" fill="#086e6c"/>
+<text x="42" y="423">4 quarters</text>
+<path d="M292.74324052956354 419H549.1385729212276" stroke="#086e6c" stroke-width="3"/>
+<circle cx="396.10087546850076" cy="419" r="4" fill="#086e6c"/>
+<text x="24" y="455" font-weight="bold">Intercept vs Platt</text>
+<text x="42" y="476">Loan</text>
+<path d="M554.1363449098473 472H569.1826152301671" stroke="#a6471c" stroke-width="3"/>
+<circle cx="561.6594800700072" cy="472" r="4" fill="#a6471c"/>
+<text x="42" y="495">2 quarters</text>
+<path d="M558.0765668343706 491H566.918907155822" stroke="#086e6c" stroke-width="3"/>
+<circle cx="561.6594800700072" cy="491" r="4" fill="#086e6c"/>
+<text x="42" y="514">3 quarters</text>
+<path d="M559.8408065003132 510H567.4742331877825" stroke="#086e6c" stroke-width="3"/>
+<circle cx="561.6594800700072" cy="510" r="4" fill="#086e6c"/>
+<text x="42" y="533">4 quarters</text>
+<path d="M559.8416712901776 529H567.4914041649965" stroke="#086e6c" stroke-width="3"/>
+<circle cx="561.6594800700072" cy="529" r="4" fill="#086e6c"/>
+<text x="653" y="95" font-size="18">Log loss</text>
+<path d="M653.0 108v440" stroke="#dde4e9"/>
+<text x="653.0" y="573" text-anchor="middle">-113.1</text>
+<path d="M728.8928571428571 108v440" stroke="#dde4e9"/>
+<text x="728.8928571428571" y="573" text-anchor="middle">-84.8</text>
+<path d="M804.7857142857142 108v440" stroke="#dde4e9"/>
+<text x="804.7857142857142" y="573" text-anchor="middle">-56.6</text>
+<path d="M880.6785714285714 108v440" stroke="#dde4e9"/>
+<text x="880.6785714285714" y="573" text-anchor="middle">-28.3</text>
+<path d="M956.5714285714286 108v440" stroke="#7f8993"/>
+<text x="956.5714285714286" y="573" text-anchor="middle">0.0</text>
+<path d="M839.8299827326457 142H879.481120129286" stroke="#a6471c" stroke-width="3"/>
+<circle cx="859.6555514309657" cy="142" r="4" fill="#a6471c"/>
+<path d="M821.9726299024749 161H900.9448460488177" stroke="#086e6c" stroke-width="3"/>
+<circle cx="859.6555514309657" cy="161" r="4" fill="#086e6c"/>
+<path d="M822.2845746291368 180H906.5122961822924" stroke="#086e6c" stroke-width="3"/>
+<circle cx="859.6555514309657" cy="180" r="4" fill="#086e6c"/>
+<path d="M824.0657785314603 199H908.6734914888144" stroke="#086e6c" stroke-width="3"/>
+<circle cx="859.6555514309657" cy="199" r="4" fill="#086e6c"/>
+<path d="M839.6537729642039 252H878.7554843614787" stroke="#a6471c" stroke-width="3"/>
+<circle cx="859.2046286628413" cy="252" r="4" fill="#a6471c"/>
+<path d="M821.4025105203012 271H900.8078605941121" stroke="#086e6c" stroke-width="3"/>
+<circle cx="859.2046286628413" cy="271" r="4" fill="#086e6c"/>
+<path d="M821.3492956622243 290H906.4946996729232" stroke="#086e6c" stroke-width="3"/>
+<circle cx="859.2046286628413" cy="290" r="4" fill="#086e6c"/>
+<path d="M823.2534852733189 309H909.1070779077596" stroke="#086e6c" stroke-width="3"/>
+<circle cx="859.2046286628413" cy="309" r="4" fill="#086e6c"/>
+<path d="M746.8620453101292 362H801.1575469010436" stroke="#a6471c" stroke-width="3"/>
+<circle cx="774.0097961055865" cy="362" r="4" fill="#a6471c"/>
+<path d="M680.8115837387334 381H880.0085102044161" stroke="#086e6c" stroke-width="3"/>
+<circle cx="774.0097961055865" cy="381" r="4" fill="#086e6c"/>
+<path d="M675.4867724867725 400H895.9545363335035" stroke="#086e6c" stroke-width="3"/>
+<circle cx="774.0097961055865" cy="400" r="4" fill="#086e6c"/>
+<path d="M679.3650447182954 419H901.9699635292641" stroke="#086e6c" stroke-width="3"/>
+<circle cx="774.0097961055865" cy="419" r="4" fill="#086e6c"/>
+<path d="M954.5801415639202 472H959.4645611151859" stroke="#a6471c" stroke-width="3"/>
+<circle cx="957.0223513395531" cy="472" r="4" fill="#a6471c"/>
+<path d="M955.2657977139534 491H958.1785986706795" stroke="#086e6c" stroke-width="3"/>
+<circle cx="957.0223513395531" cy="491" r="4" fill="#086e6c"/>
+<path d="M955.1013641696437 510H958.0715625385358" stroke="#086e6c" stroke-width="3"/>
+<circle cx="957.0223513395531" cy="510" r="4" fill="#086e6c"/>
+<path d="M955.0071580285339 529H958.0070958795959" stroke="#086e6c" stroke-width="3"/>
+<circle cx="957.0223513395531" cy="529" r="4" fill="#086e6c"/>
+</g></svg>
