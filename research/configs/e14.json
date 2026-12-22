@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "seed": 20261222,
+  "parent": "reports/e06/input.json",
+  "reference": "reports/e06/macro_rolling_eval.csv",
+  "extreme": "2020-12-01",
+  "fixed_rho": 0.15,
+  "regularization_weight": 0.5,
+  "rho_bounds": [0.03, 0.20],
+  "factor_caps": [2, 3],
+  "winsor_quantiles": [0.05, 0.95],
+  "design": "Retrospective 25-origin factorial sensitivity. Refit the systematic factor for every rho. Separate frozen-factor bridge for attribution. Clip only forecast factors. Fixed 15% is an illustrative Basel-style mortgage benchmark."
+}

@@ -85,3 +85,8 @@
 
 - [E13](e13_report.md) replayed strict probation and latest terminal ownership. Survival MAE improved by 0.0581 and 0.0678 against recorded mature and immature targets. Excluding fallback zeros reversed both comparisons. Diagnostic only.
 - All four hashes matched across 4.193 and 3.872 second runs. Ruff passed and 215 tests passed with 16 warnings.
+
+### E14 | Vasicek asset correlation and extreme forecast error
+
+- [E14](e14_report.md) matched E06 across 25 origins. Unemployment change contributed −24.157 of the December 2020 forecast factor of −24.526. Changing correlation with full refitting left raw forecasts invariant. Best capped RMSE was 136.40 bp versus 134.62 bp for the historical mean.
+- Four hashes matched across 0.424 and 0.409 second runs. Ruff passed and 219 tests passed with 16 warnings. E08 remains blocked.

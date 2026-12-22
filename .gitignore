@@ -215,3 +215,11 @@ reports/e13/*
 !reports/e13/cohort_calibration_comparison.csv
 !reports/e13/input.json
 !reports/e13/e13_survival_lgd.svg
+
+# E14 aggregate factor diagnostics
+!reports/e14/
+reports/e14/*
+!reports/e14/vasicek_rho_sensitivity.csv
+!reports/e14/extreme_origin_decomposition.csv
+!reports/e14/input.json
+!reports/e14/e14_vasicek_diagnostic.svg
