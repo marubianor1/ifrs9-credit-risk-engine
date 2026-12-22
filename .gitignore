@@ -140,3 +140,12 @@ reports/e03d/*
 !reports/e03d/cash_flow_uniqueness_audit.csv
 !reports/e03d/input.json
 !reports/e03d/attribution_robustness.svg
+
+# E04 aggregate results
+!reports/e04/
+reports/e04/*
+!reports/e04/model_comparison.csv
+!reports/e04/temporal_metrics_by_year.csv
+!reports/e04/explanation_stability.csv
+!reports/e04/input.json
+!reports/e04/e04_performance_and_xai.svg

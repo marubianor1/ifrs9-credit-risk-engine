@@ -1,0 +1,10 @@
+{
+ "version": 1, "seed": 20261222, "percent": 3,
+ "origin": "2022-03-01", "cutoff": "2026-03-01",
+ "source": "artifacts/pd/pd_behavioural_qe_v1/pd_predictions.parquet",
+ "monthly": "data/gold/freddie/loan_month/*/*.parquet",
+ "static": "data/gold/freddie/loan_static/*/*.parquet",
+ "features": ["original_credit_score","original_dti","original_ltv","current_actual_upb","current_interest_rate","delinquency_months","max_delinquency_months_to_date","months_delinquent_to_date","months_since_origination","current_upb_to_original_upb"],
+ "knots": 5, "iterations": 70, "leaves": 12, "repeats": 3,
+ "psi_edges": [0,0.001,0.002,0.005,0.01,0.02,0.05,0.1,1]
+}

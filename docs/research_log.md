@@ -36,3 +36,8 @@
 
 - Replayed 30,897 strict three-month episodes. All three alternatives removed 2,043 excess uses. First consolidation changed mean LGD by +1.94 pp on 6,464 common entries. See [E03D](e03d_report.md).
 - Five file hashes matched (3.563 and 3.590 seconds). Ruff passed, 180 tests passed with 16 warnings. No production integration.
+
+### E04 | Statistical learning and explanation stability
+
+- Trained three diagnostic models on 191,062 mature observations. Spline logistic reduced Brier by 0.000347 on 101,435 retrospective OOT snapshots but still overpredicted. Boosting had the highest rank stability. See [E04](e04_report.md).
+- Five hashes matched (21.188 and 20.620 seconds). Ruff passed. 183 tests passed with 16 warnings. No model promotion.
