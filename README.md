@@ -1,8 +1,23 @@
 # IFRS 9 Credit Risk Engine
 
-Professional portfolio/research project implementing a reproducible IFRS 9 credit risk and expected credit loss workflow in Python, with a Streamlit application for model review, scenario analysis, monitoring, and AI-assisted reporting.
+Economic shifts can leave borrower rankings intact while materially changing the accuracy of estimated default probabilities. This Python research project studies how statistical learning and trustworthy AI can improve the accuracy, robustness, interpretability and reliability of IFRS 9 credit risk models under changing economic conditions.
 
-This is not a regulatory production system. It is designed to demonstrate credit-risk engineering, model governance thinking, point-in-time controls, reproducible artifact generation, and deployment-safe presentation.
+## Research questions and evidence
+
+Does recalibration transfer across economic periods? When do flexible models justify their additional complexity? How do uncertainty and temporal drift propagate into staging and discounted losses?
+
+**E01 completed · retrospective behavioural PD study.** A paired comparison on 362,695 Freddie Mac loans accounts for repeated quarterly observations within loans. From March 2022 through March 2025, the observed 12-month default rate was 0.607%.
+
+|Forecast|Mean PD|Brier score|
+|---|---:|---:|
+|Raw logistic|0.472%|0.005883|
+|Logistic recalibration|1.820%|0.006121|
+
+The Brier increase was 0.000237 (loan-clustered 95% interval 0.000226 to 0.000248). The update overpredicted risk. Overlapping label windows limit prospective interpretation. The existing ECL workflow remains a demonstration pending component validation.
+
+![Annual OOT results](reports/e01/rates.svg)
+
+Read the [study and reproduction instructions](docs/methodology.md), [audit](docs/research_audit.md), [governance register](docs/model_governance.md) and [research log](docs/research_log.md). The [twelve-week agenda](docs/research_agenda.md) prioritises temporal refitting, recovery selection, interpretable challengers, survival analysis and vintage-aware stress testing. [Research alignment](docs/research_alignment.md) maps planned evidence to doctoral themes.
 
 ## Highlights
 

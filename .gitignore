@@ -89,3 +89,10 @@ historical_data*.zip
 !tests/fixtures/**/*.csv
 !tests/fixtures/**/*.txt
 !deployment/**
+
+# Reviewed aggregate research outputs
+!reports/e01/
+reports/e01/*
+!reports/e01/input.json
+!reports/e01/rates.svg
+!reports/e01/results.csv

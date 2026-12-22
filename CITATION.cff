@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the software and identify the Git commit used."
+title: "IFRS 9 Credit Risk Engine"
+type: software
+authors:
+  - family-names: Rubiano
+    given-names: Mario
+repository-code: "https://github.com/marubianor1/ifrs9-credit-risk-engine"
