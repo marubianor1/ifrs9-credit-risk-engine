@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="440" viewBox="0 0 1100 440" role="img">
+<title>Spline logistic under input stress</title><rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" font-size="15" fill="#19344d">
+<text x="30" y="42" font-size="25" font-weight="bold">Spline logistic under input stress</text>
+<text x="30" y="74">Retrospective OOT · the LTV shift resamples intact rows · dispersion is the PD SD</text>
+<text x="30" y="125" font-size="18">Brier score</text>
+<text x="30" y="186.0">clean</text>
+<rect x="190" y="170.0" width="196.213" height="21" fill="#285979"/>
+<text x="396.213" y="186.0">0.006223</text>
+<text x="30" y="225.16666666666666">missing_0.1</text>
+<rect x="190" y="209.16666666666666" width="195.191" height="21" fill="#007568"/>
+<text x="395.191" y="225.16666666666666">0.006191</text>
+<text x="30" y="264.3333333333333">missing_0.3</text>
+<rect x="190" y="248.33333333333331" width="196.322" height="21" fill="#007568"/>
+<text x="396.322" y="264.3333333333333">0.006227</text>
+<text x="30" y="303.5">noise_0.1</text>
+<rect x="190" y="287.5" width="196.415" height="21" fill="#007568"/>
+<text x="396.415" y="303.5">0.006230</text>
+<text x="30" y="342.66666666666663">noise_0.3</text>
+<rect x="190" y="326.66666666666663" width="197.512" height="21" fill="#007568"/>
+<text x="397.512" y="342.66666666666663">0.006265</text>
+<text x="30" y="381.83333333333337">shift_ltv</text>
+<rect x="190" y="365.83333333333337" width="235.000" height="21" fill="#007568"/>
+<text x="435.000" y="381.83333333333337">0.007454</text>
+<text x="570" y="125" font-size="18">Prediction dispersion</text>
+<text x="570" y="186.0">clean</text>
+<rect x="730" y="170.0" width="208.802" height="21" fill="#285979"/>
+<text x="948.802" y="186.0">4.13%</text>
+<text x="570" y="225.16666666666666">missing_0.1</text>
+<rect x="730" y="209.16666666666666" width="184.609" height="21" fill="#007568"/>
+<text x="924.609" y="225.16666666666666">3.65%</text>
+<text x="570" y="264.3333333333333">missing_0.3</text>
+<rect x="730" y="248.33333333333331" width="136.975" height="21" fill="#007568"/>
+<text x="876.975" y="264.3333333333333">2.71%</text>
+<text x="570" y="303.5">noise_0.1</text>
+<rect x="730" y="287.5" width="208.724" height="21" fill="#007568"/>
+<text x="948.724" y="303.5">4.13%</text>
+<text x="570" y="342.66666666666663">noise_0.3</text>
+<rect x="730" y="326.66666666666663" width="210.088" height="21" fill="#007568"/>
+<text x="950.088" y="342.66666666666663">4.15%</text>
+<text x="570" y="381.83333333333337">shift_ltv</text>
+<rect x="730" y="365.83333333333337" width="235.000" height="21" fill="#007568"/>
+<text x="975.000" y="381.83333333333337">4.64%</text>
+</g></svg>

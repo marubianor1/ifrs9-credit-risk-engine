@@ -56,3 +56,9 @@
 
 - Contractual MAE won 15 of 25 horizon–LTV cells. Current balance won all ten through six months. Replayed archived stages exactly on 682,597 sampled quarter-end rows. See [E07](e07_report.md).
 - Four checksums matched (1.225 and 1.211 seconds). Ruff passed, 192 tests passed with 16 warnings. No staging or exposure changes.
+
+### E09 | Perturbations, review and narrative safeguards
+
+- Reproduced both clean E04 baselines. Spline AUROC fell to 0.7996 under 30% masking. At 5% clean referral the variance proxy captured 42.57% of squared error. No analyst performance was assumed.
+- Existing generation warned on three of eight invalid claims and returned all eight. A research-only two-template rule withheld all eight. [E09](e09_report.md) records the unresolved display and export risk.
+- Five hashes matched (8.363 and 7.503 seconds). Ruff passed. 195 tests passed with 16 warnings. No production or ECL changes.

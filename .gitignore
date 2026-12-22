@@ -173,3 +173,12 @@ reports/e07/*
 !reports/e07/sicr_threshold_sensitivity.csv
 !reports/e07/input.json
 !reports/e07/ead_sicr_robustness.svg
+
+# E09 aggregate audit
+!reports/e09/
+reports/e09/*
+!reports/e09/perturbation_robustness.csv
+!reports/e09/abstention_tradeoff.csv
+!reports/e09/narrative_guardrail_audit.csv
+!reports/e09/input.json
+!reports/e09/e09_robustness.svg
