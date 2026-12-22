@@ -123,3 +123,11 @@ reports/e03b/*
 !reports/e03b/target_sensitivity_comparison.csv
 !reports/e03b/input.json
 !reports/e03b/cure_lgd_integrity.svg
+
+# E03C aggregate probation sensitivity
+!reports/e03c/
+reports/e03c/*
+!reports/e03c/probation_sensitivity_summary.csv
+!reports/e03c/redefault_and_duplication_comparison.csv
+!reports/e03c/input.json
+!reports/e03c/probation_robustness.svg

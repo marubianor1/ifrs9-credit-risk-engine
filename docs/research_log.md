@@ -25,3 +25,9 @@
 - Of 610 later positive cure assignments, 277 share a terminal with a subsequent default. None of the 5,804 fallback zeros had an explicit reported loss amount. Monthly modification costs occurred in 2,929. See [E03B](e03b_report.md) for attribution limits.
 - Truncation lowered resolved OOT mean LGD by 7.45 pp. The 12-month consolidation proxy lowered matched-chain LGD by 4.60 pp versus archived. No target overwrite, model change or ECL integration. Recommend an isolated probation replay.
 - Runs took 1.139 and 1.151 seconds. Five SHA-256 checksums matched. Ruff passed. Full suite passed with 174 tests and 14 warnings.
+
+### E03C | Default episode reconstruction and cure probation
+
+- Started from clean 074d1ce. Traced the default-row offset in the historical SQL and independently replayed 15 Silver partitions. Verified all 31,685 archived entries, cure and terminal dates, resolution types, OOT membership and bounded targets.
+- [Strict three-month probation](e03c_report.md) reduced episodes by 788 and repeated terminal assignments by 305 across all splits. Mean LGD rose 1.11 pp on 4,427 common OOT entries (loan-clustered 95% CI 0.81 to 1.42 pp). Longer rules reduced observed redefaults while increasing censoring.
+- Two runs took 3.464 and 3.306 seconds. All four SHA-256 checksums matched. Verified the SVG, manifest hashes and count identities. Ruff passed and the full suite passed with 178 tests and 14 warnings. No model, archived data or ECL change.
