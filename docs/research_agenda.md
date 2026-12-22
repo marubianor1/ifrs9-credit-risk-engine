@@ -1,6 +1,6 @@
 # Twelve-week research agenda
 
-Priority follows validity risk first, then doctoral evidence per unit of effort. Each row depends on the preceding controls relevant to its inputs. Weeks are work estimates. Only E01 is complete.
+Priority follows validity risk first, then doctoral evidence per unit of effort. Each row depends on the preceding controls relevant to its inputs. Weeks are work estimates. E01 and the retrospective [E02 calibration study](e02_report.md) are complete. Upstream feature and censoring audits remain open.
 
 |Week|Study and effort|Question and reviewable output|
 |---|---|---|

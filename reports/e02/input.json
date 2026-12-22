@@ -1,0 +1,72 @@
+{
+  "config": {
+    "version": 1,
+    "seed": 20261222,
+    "source": "artifacts/pd/pd_behavioural_qe_v1/pd_predictions.parquet",
+    "history_start": "2019-03-01",
+    "first_origin": "2022-03-01",
+    "last_origin": "2025-03-01",
+    "outcomes_through": "2026-03-01",
+    "horizon_months": 12,
+    "half_life_months": 12,
+    "psi_edges": [
+      0,
+      0.001,
+      0.002,
+      0.005,
+      0.01,
+      0.02,
+      0.05,
+      0.1,
+      1
+    ],
+    "strategies": {
+      "frozen_raw": [
+        "raw",
+        0
+      ],
+      "static_recal": [
+        "static",
+        0
+      ],
+      "rolling_intercept_12m": [
+        "intercept",
+        12
+      ],
+      "rolling_intercept_24m": [
+        "intercept",
+        24
+      ],
+      "rolling_platt_12m": [
+        "platt",
+        12
+      ],
+      "rolling_platt_24m": [
+        "platt",
+        24
+      ],
+      "expanding_platt": [
+        "platt",
+        0
+      ],
+      "weighted_platt": [
+        "weighted",
+        0
+      ]
+    }
+  },
+  "sha256": "480b989fd0fd7b1e515d1fc4f1a5219eda11afb710be7881d8457e7826c423cb",
+  "config_sha256": "a0f54e0d4aaf5b3d73b307dc2210d8df5778f865042546220888ba12c67050a7",
+  "code_sha256": "ca2d3c3794c64937afc25d115edb6fad5494382a4397ea33c49a527d1816791d",
+  "duckdb_settings": {
+    "threads": 1,
+    "memory_limit": "512MB"
+  },
+  "versions": {
+    "duckdb": "1.5.5",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.1"
+  }
+}

@@ -96,3 +96,12 @@ reports/e01/*
 !reports/e01/input.json
 !reports/e01/rates.svg
 !reports/e01/results.csv
+
+# E02 aggregate evidence only
+!reports/e02/
+reports/e02/*
+!reports/e02/results_overall.csv
+!reports/e02/results_by_origin.csv
+!reports/e02/loan_overlap_diagnostics.csv
+!reports/e02/input.json
+!reports/e02/calibration_drift.svg
