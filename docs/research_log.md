@@ -46,3 +46,8 @@
 
 - Refit the mean, Vasicek and satellite models at 25 origins using mature targets and a 90-day macro delay proxy. Normalized timestamp units before as-of alignment. The mean had lowest RMSE. December 2020 accounted for 99.54% of Vasicek squared error. [E06](e06_report.md) documents revision and extrapolation risk.
 - Four checksums matched (0.341 and 0.312 seconds). Ruff passed. 186 tests passed with 16 warnings including two pandas future warnings from synthetic E03D fixtures. No model or ECL changes.
+
+### E05 | Competing risks
+
+- Compared three curves through 36 months on 8,015 mature entrants. Competing incidence was 1.207% versus 2.165% observed. [E05](e05_report.md) documents the 2022 shortfall.
+- Four hashes matched (1.775 and 2.103 seconds). Ruff passed. 189 tests passed with 16 warnings. No lifetime extrapolation or ECL integration.

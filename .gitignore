@@ -157,3 +157,11 @@ reports/e06/*
 !reports/e06/scenario_sensitivity.csv
 !reports/e06/input.json
 !reports/e06/macro_forecast_comparison.svg
+
+# E05 aggregate evidence
+!reports/e05/
+reports/e05/*
+!reports/e05/lifetime_pd_comparison.csv
+!reports/e05/competing_risks_summary.csv
+!reports/e05/input.json
+!reports/e05/survival_curves.svg
