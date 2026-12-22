@@ -165,3 +165,11 @@ reports/e05/*
 !reports/e05/competing_risks_summary.csv
 !reports/e05/input.json
 !reports/e05/survival_curves.svg
+
+# E07 aggregate evidence
+!reports/e07/
+reports/e07/*
+!reports/e07/ead_segment_horizon_eval.csv
+!reports/e07/sicr_threshold_sensitivity.csv
+!reports/e07/input.json
+!reports/e07/ead_sicr_robustness.svg

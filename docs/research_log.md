@@ -51,3 +51,8 @@
 
 - Compared three curves through 36 months on 8,015 mature entrants. Competing incidence was 1.207% versus 2.165% observed. [E05](e05_report.md) documents the 2022 shortfall.
 - Four hashes matched (1.775 and 2.103 seconds). Ruff passed. 189 tests passed with 16 warnings. No lifetime extrapolation or ECL integration.
+
+### E07 | EAD and SICR robustness
+
+- Contractual MAE won 15 of 25 horizon–LTV cells. Current balance won all ten through six months. Replayed archived stages exactly on 682,597 sampled quarter-end rows. See [E07](e07_report.md).
+- Four checksums matched (1.225 and 1.211 seconds). Ruff passed, 192 tests passed with 16 warnings. No staging or exposure changes.

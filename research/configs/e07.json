@@ -1,0 +1,9 @@
+{
+ "version": 1, "seed": 20261222,
+ "ead": "artifacts/ead/ead_v1/ead_observations.parquet",
+ "staging": "data/gold/freddie/staging/part-staging.parquet",
+ "start": "2022-01-01", "end": "2025-03-01", "staging_percent": 20,
+ "rules": {"base_2x":[2,null],"relative_1.5x":[1.5,null],"relative_1.9x":[1.9,null],
+ "relative_2.1x":[2.1,null],"relative_3x":[3,null],
+ "relative_1.01x":[1.01,null],"absolute_49bp":[null,0.0049],"absolute_51bp":[null,0.0051],"absolute_50bp":[null,0.005],"absolute_100bp":[null,0.01],"either_2x_50bp":[2,0.005]}
+}

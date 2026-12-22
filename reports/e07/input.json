@@ -1,0 +1,81 @@
+{
+  "code_sha256": "71bb1b1536b8fbe7d39d4eee96e857bda47abc845825b364b8c7d1190f21b3da",
+  "config": {
+    "ead": "artifacts/ead/ead_v1/ead_observations.parquet",
+    "end": "2025-03-01",
+    "rules": {
+      "absolute_100bp": [
+        null,
+        0.01
+      ],
+      "absolute_49bp": [
+        null,
+        0.0049
+      ],
+      "absolute_50bp": [
+        null,
+        0.005
+      ],
+      "absolute_51bp": [
+        null,
+        0.0051
+      ],
+      "base_2x": [
+        2,
+        null
+      ],
+      "either_2x_50bp": [
+        2,
+        0.005
+      ],
+      "relative_1.01x": [
+        1.01,
+        null
+      ],
+      "relative_1.5x": [
+        1.5,
+        null
+      ],
+      "relative_1.9x": [
+        1.9,
+        null
+      ],
+      "relative_2.1x": [
+        2.1,
+        null
+      ],
+      "relative_3x": [
+        3,
+        null
+      ]
+    },
+    "seed": 20261222,
+    "staging": "data/gold/freddie/staging/part-staging.parquet",
+    "staging_percent": 20,
+    "start": "2022-01-01",
+    "version": 1
+  },
+  "config_sha256": "1867be5e28d9dd4c1101699e77310b5a882436df7a1767e7f538d98e319aa74a",
+  "duckdb_settings": {
+    "memory_limit": "512MB",
+    "threads": 1
+  },
+  "helper_sha256": "a056350ba3a25588260b47f31d5a94e1317c55d615ae3a32a09f035989f98a40",
+  "input_sha256": {
+    "artifacts/ead/ead_v1/ead_observations.parquet": "81a49210718c8302f75cbae96b08c69c758b909c26d3e240e45ef3fc04fed9a5",
+    "config/sicr.yaml": "e938f76b6a85de4224190fed86ca6f085ba7c32484c9610b2f0cb6411ce2440c",
+    "data/gold/freddie/staging/part-staging.parquet": "36b14184988b75a8cdb8e817db55f8c893865811c49cb645e4979e3f808e0c20",
+    "poetry.lock": "3a9e7c6cfeb6c74343bfd5bd31ec0d8e8abbd559a009381072ae5f149c819691"
+  },
+  "output_sha256": {
+    "ead_segment_horizon_eval.csv": "93a04c9be182225c547576616a58b9acd4eb554573d8846d0efa030e04d52ac5",
+    "ead_sicr_robustness.svg": "ee4ae1743b982742ae50940bc57ff6fa5e15b8b269f16e88c05720bcb331563f",
+    "sicr_threshold_sensitivity.csv": "6f2d95bb0110182eba9b9b8dd3bcca5b12147a1fc8a79299f96e6f147ca01b30"
+  },
+  "python": "3.11.4",
+  "versions": {
+    "duckdb": "1.5.5",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3"
+  }
+}
