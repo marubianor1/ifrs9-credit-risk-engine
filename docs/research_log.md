@@ -110,3 +110,7 @@
 ## Working Paper 2 · December 2026
 
 [Draft](working_paper_2_draft.md) and [PDF](../papers/wp2/working_paper_2.pdf). E03 through E03D, E05, E13 and E16 connect cure timing and competing exits to the limits of recovery evidence. Only 80 of 2,343 mature resolved entries meet the support rule. E08 remains blocked. Clean pdfLaTeX and BibTeX builds matched byte for byte with no final warnings. Source checksums verified, 228 tests passed with 16 warnings and Ruff passed.
+
+## Working Paper 3 · December 2026
+
+[Draft](working_paper_3_draft.md) and [PDF](../papers/wp3/working_paper_3.pdf). E06, E07, E09, E14 and E15 examine extrapolation, scenario sensitivity, staging and human review. E08 remains blocked. Replaced literal Phi and plus-minus symbols with LaTeX math commands and updated only the TeX digest. All 38 entries passed `shasum -a 256 -c papers/wp3/sources.sha256`. Two clean pdfLaTeX and BibTeX builds yielded identical 11-page PDFs with zero final warnings. All 228 tests passed with 16 warnings and Ruff passed.
