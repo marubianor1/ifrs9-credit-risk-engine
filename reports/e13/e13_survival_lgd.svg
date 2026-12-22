@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="440" viewBox="0 0 1100 440" role="img">
+<title>LGD under strict three-month probation</title><rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" font-size="15" fill="#19344d">
+<text x="30" y="42" font-size="25" font-weight="bold">LGD under strict three-month probation</text>
+<text x="30" y="74">OOT resolutions through month 36 · recorded targets include fallback zeros</text>
+<text x="30" y="125" font-size="18">Mature cohort · mean LGD</text>
+<text x="30" y="186.0">Recorded</text>
+<rect x="190" y="170.0" width="57.228" height="21" fill="#285979"/>
+<text x="257.228" y="186.0">21.1%</text>
+<text x="30" y="244.75">Archived</text>
+<rect x="190" y="228.75" width="103.433" height="21" fill="#007568"/>
+<text x="303.433" y="244.75">38.1%</text>
+<text x="30" y="303.5">Survival</text>
+<rect x="190" y="287.5" width="74.863" height="21" fill="#007568"/>
+<text x="274.863" y="303.5">27.6%</text>
+<text x="30" y="362.25">Two-part</text>
+<rect x="190" y="346.25" width="235.000" height="21" fill="#007568"/>
+<text x="435.000" y="362.25">86.7%</text>
+<text x="570" y="125" font-size="18">Immature cohort · mean LGD</text>
+<text x="570" y="186.0">Recorded</text>
+<rect x="730" y="170.0" width="45.247" height="21" fill="#285979"/>
+<text x="785.247" y="186.0">16.7%</text>
+<text x="570" y="244.75">Archived</text>
+<rect x="730" y="228.75" width="104.092" height="21" fill="#007568"/>
+<text x="844.092" y="244.75">38.5%</text>
+<text x="570" y="303.5">Survival</text>
+<rect x="730" y="287.5" width="75.471" height="21" fill="#007568"/>
+<text x="815.471" y="303.5">27.9%</text>
+<text x="570" y="362.25">Two-part</text>
+<rect x="730" y="346.25" width="235.000" height="21" fill="#007568"/>
+<text x="975.000" y="362.25">86.8%</text>
+</g></svg>

@@ -207,3 +207,11 @@ reports/e12/*
 !reports/e12/tost_equivalence.csv
 !reports/e12/input.json
 !reports/e12/e12_inference_comparison.svg
+
+# E13 aggregate recovery diagnostics
+!reports/e13/
+reports/e13/*
+!reports/e13/survival_lgd_summary.csv
+!reports/e13/cohort_calibration_comparison.csv
+!reports/e13/input.json
+!reports/e13/e13_survival_lgd.svg

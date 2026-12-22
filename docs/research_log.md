@@ -80,3 +80,8 @@
 - Replayed E11 at f26a7f3 and matched quarterly losses and archived paired intervals. Recorded the existing [methodological review](adsfcr_gap_analysis.md) alongside an independent [E12 implementation and report](e12_report.md).
 - All 18 moving-block intervals against frozen references excluded zero. For rolling intercept versus frozen spline the HAC estimates correspond to 5.99 effective Brier origins and 5.31 log loss origins. Both approximate TOST checks supported equivalence to rolling Platt under research margins. Only 13 retrospective quarters were available.
 - Two runs matched all five SHA-256 hashes (7.870 and 6.913 seconds). Ruff passed. 211 tests passed with 16 warnings. E08 remains blocked.
+
+### E13 | Survival-based LGD and cure calibration
+
+- [E13](e13_report.md) replayed strict probation and latest terminal ownership. Survival MAE improved by 0.0581 and 0.0678 against recorded mature and immature targets. Excluding fallback zeros reversed both comparisons. Diagnostic only.
+- All four hashes matched across 4.193 and 3.872 second runs. Ruff passed and 215 tests passed with 16 warnings.
