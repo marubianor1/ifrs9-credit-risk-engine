@@ -68,3 +68,9 @@
 - Read 11 studies through 06544c6, using methodology.md for E01. E08 remains conditional. Verified nine output manifests and pinned the four E01/E02 CSVs separately. Created a [research synthesis](e10_synthesis_report.md) and three provisional paper directions.
 - Proposed 25 retrospective checks. Ten passed and 15 failed, including two evidence coverage gaps. Every component has an open issue. E08 remains blocked for approval review.
 - A draft comparison crossed a formatting and label edit. After freezing code and config, both CLI runs and two isolated replays produced identical hashes for all three outputs. Ruff passed and 199 tests passed with 16 warnings. No financial or data artifacts were changed.
+
+### E11 | Rolling recalibration of interpretable nonlinear PD models
+
+- Fixed the local protocol before evaluation on 04b6b04. Reproduced E04 frozen baselines and used maturity-purged historical scores across 13 retrospective origins.
+- Rolling intercept versus frozen spline reduced Brier by 0.000275 and log loss by 0.003611. Both membership groups improved. The Brier contrast between groups remained inconclusive. See the [study](e11_report.md) and [working paper outline](working_paper_1_outline.md).
+- After a Ruff generator-expression fix, both runs matched all five SHA-256 hashes (8.672 and 8.106 seconds). Ruff passed and 203 tests passed with 16 warnings. E08 remains blocked.

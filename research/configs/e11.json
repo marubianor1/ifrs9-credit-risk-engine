@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "seed": 20261222,
+  "registered_on": "2026-12-22",
+  "base_commit": "04b6b04",
+  "design": "Local protocol frozen before E11 evaluation. Retrospective OOT, previously inspected in E01, E02, E04 and E09.",
+  "parent": "research/configs/e04.json",
+  "reference_results": "reports/e04/model_comparison.csv",
+  "history_start": "2019-03-01",
+  "first_origin": "2022-03-01",
+  "last_origin": "2025-03-01",
+  "label_months": 12,
+  "half_life_months": 12,
+  "clip": 1e-10,
+  "calibration_history": "At each pre-OOT quarter, fit an E04-style spline on all snapshots whose labels mature by that historical quarter. From first_origin use frozen spline scores. Include calibration labels mature by each OOT origin, inclusive. Rolling lower boundary is open.",
+  "strategies": {
+    "logistic_frozen": ["raw", 0],
+    "spline_frozen": ["raw", 0],
+    "spline_rolling_intercept_12m": ["intercept", 12],
+    "spline_rolling_platt_12m": ["platt", 12],
+    "spline_expanding_platt": ["platt", 0],
+    "spline_weighted_platt": ["weighted", 0]
+  },
+  "primary": "spline_rolling_intercept_12m minus spline_frozen on pooled equal-snapshot Brier. Support requires the upper loan-clustered 95% confidence limit below zero.",
+  "secondary": "Report all paired Brier and natural log loss differences against both frozen models. Pointwise intervals. No selection, multiplicity adjustment, or automatic promotion.",
+  "calibrator": "Unpenalised logistic update on log odds. Intercept-only fixes slope at one. Abort on failed fit or single-class window.",
+  "psi": "E04 bins and smoothing. Logistic training scores for logistic. Frozen spline training scores for all spline strategies.",
+  "sensitivity": "At each origin, unseen means absent from all mature calibration history since 2019, as in E02. Also compare to absence from the union with the E04 base fit. Pool by snapshot and cluster unseen-minus-seasoned contrasts by loan.",
+  "expected": {"train": 191062, "oot": 101435, "loans": 10917, "positives": 685}
+}

@@ -189,3 +189,12 @@ reports/e10/*
 !reports/e10/experiment_synthesis_matrix.csv
 !reports/e10/validation_gates.csv
 !reports/e10/input.json
+
+# E11 aggregate recalibration study
+!reports/e11/
+reports/e11/*
+!reports/e11/results_overall.csv
+!reports/e11/results_by_origin.csv
+!reports/e11/loan_disjoint_sensitivity.csv
+!reports/e11/input.json
+!reports/e11/e11_spline_recalibration.svg
