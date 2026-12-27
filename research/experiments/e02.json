@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "seed": 20261222,
+  "source": "artifacts/pd/pd_behavioural_qe_v1/pd_predictions.parquet",
+  "history_start": "2019-03-01",
+  "first_origin": "2022-03-01",
+  "last_origin": "2025-03-01",
+  "outcomes_through": "2026-03-01",
+  "horizon_months": 12,
+  "half_life_months": 12,
+  "psi_edges": [0, 0.001, 0.002, 0.005, 0.01, 0.02, 0.05, 0.1, 1],
+  "strategies": {
+    "frozen_raw": ["raw", 0],
+    "static_recal": ["static", 0],
+    "rolling_intercept_12m": ["intercept", 12],
+    "rolling_intercept_24m": ["intercept", 24],
+    "rolling_platt_12m": ["platt", 12],
+    "rolling_platt_24m": ["platt", 24],
+    "expanding_platt": ["platt", 0],
+    "weighted_platt": ["weighted", 0]
+  }
+}

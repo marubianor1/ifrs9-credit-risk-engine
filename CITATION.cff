@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the software and identify the Git commit used."
+title: "Financial Risk Modelling and Trustworthy Artificial Intelligence Research Framework"
+type: software
+authors:
+  - family-names: Rubiano Rojas
+    given-names: Mario Andres
+repository-code: "https://github.com/marubianor1/ifrs9-credit-risk-engine"
+abstract: >-
+  Reproducible mortgage credit risk research using the IFRS 9 Credit Risk
+  Engine to study calibration, outcome identification, forecast robustness
+  and decision-making under uncertainty.
+keywords:
+  - credit risk
+  - IFRS 9
+  - statistical learning
+  - trustworthy artificial intelligence

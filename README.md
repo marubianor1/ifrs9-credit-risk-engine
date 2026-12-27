@@ -1,8 +1,35 @@
-# IFRS 9 Credit Risk Engine
+# Financial Risk Modelling and Trustworthy Artificial Intelligence Research Framework
 
-Professional portfolio/research project implementing a reproducible IFRS 9 credit risk and expected credit loss workflow in Python, with a Streamlit application for model review, scenario analysis, monitoring, and AI-assisted reporting.
+The IFRS 9 Credit Risk Engine provides a common empirical setting for one question. **How can statistical learning, probabilistic reasoning, and trustworthy artificial intelligence improve financial risk modelling and decision-making under uncertainty?**
 
-This is not a regulatory production system. It is designed to demonstrate credit-risk engineering, model governance thinking, point-in-time controls, reproducible artifact generation, and deployment-safe presentation.
+The [research axes](docs/research_axes.md) link statistical learning, uncertainty, model governance, human–AI collaboration and digital finance to the same experiments. The [alignment matrix](docs/research_alignment.md) identifies candidate research directions for Australian doctoral applications. The [delegation protocol](research/axis_04_human_ai/protocol.md) is a proposed simulation. Tokenisation remains a scoping extension. [E08 remains blocked](docs/e10_synthesis_report.md).
+
+### Working paper drafts
+
+|Paper|Question|Evidence|
+|---|---|---|
+|[WP1 · Probability calibration](papers/wp1/working_paper_1.pdf)|Does recalibration under temporal shift improve forecasts on the same loans?|[Manuscript](docs/working_paper_1_draft.md) · [Source hashes](papers/wp1/sources.sha256)|
+|[WP2 · Mortgage workouts](papers/wp2/working_paper_2.pdf)|Which losses can be identified when recovery amounts are missing?|[Manuscript](docs/working_paper_2_draft.md) · [Source hashes](papers/wp2/sources.sha256)|
+|[WP3 · Forecast robustness and human oversight](papers/wp3/working_paper_3.pdf)|When should a forecast or numerical claim trigger review?|[Manuscript](docs/working_paper_3_draft.md) · [Source hashes](papers/wp3/sources.sha256)|
+
+## Research questions and evidence
+
+Start with the [2023–2026 research guide](docs/research/README.md) and [prioritised roadmap](docs/research/research_roadmap.md). Before introducing a method, cite the relevant evidence and update the [literature matrix](docs/research/literature_matrix.csv). Preserve frozen baselines, run controlled experiments under the [design protocol](docs/research/experimental_design.md), log decisions and distinguish experimental results from independently validated models.
+
+Does recalibration transfer across economic periods? When do flexible models justify their additional complexity? How do uncertainty and temporal drift propagate into staging and discounted losses?
+
+**E01 completed · retrospective behavioural PD study.** A paired comparison on 362,695 Freddie Mac loans accounts for repeated quarterly observations within loans. From March 2022 through March 2025, the observed 12-month default rate was 0.607%.
+
+|Forecast|Mean PD|Brier score|
+|---|---:|---:|
+|Raw logistic|0.472%|0.005883|
+|Logistic recalibration|1.820%|0.006121|
+
+The Brier increase was 0.000237 (loan-clustered 95% interval 0.000226 to 0.000248). The update overpredicted risk. Overlapping label windows limit prospective interpretation. The existing ECL workflow remains a demonstration pending component validation.
+
+![Annual OOT results](reports/e01/rates.svg)
+
+Read the [study and reproduction instructions](docs/methodology.md), [audit](docs/research_audit.md), [governance register](docs/model_governance.md) and [research log](docs/research_log.md). The [twelve-week agenda](docs/research_agenda.md) prioritises temporal refitting, recovery selection, interpretable challengers, survival analysis and vintage-aware stress testing. [Research alignment](docs/research_alignment.md) maps planned evidence to doctoral themes.
 
 ## Highlights
 

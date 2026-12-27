@@ -1,0 +1,282 @@
+{
+  "code_sha256": "4e42679b0ffbf59fa33ab39fe43c42a05381f2c6e43713579dd5ac175d1cd52f",
+  "component_status": {
+    "AI Reporting Guardrails": "FAIL",
+    "EAD": "FAIL",
+    "LGD": "FAIL",
+    "Lifetime PD": "FAIL",
+    "Macroeconomics": "FAIL",
+    "PD": "FAIL",
+    "SICR": "FAIL"
+  },
+  "config": {
+    "components": {
+      "AI Reporting Guardrails": [
+        [
+          "AI01",
+          "Invalid narratives flagged by existing generator, of eight",
+          "eq",
+          8
+        ],
+        [
+          "AI02",
+          "Invalid narratives returned by existing generator",
+          "eq",
+          0
+        ],
+        [
+          "AI03",
+          "Valid controls returned unflagged, of two",
+          "eq",
+          2
+        ]
+      ],
+      "EAD": [
+        [
+          "EA01",
+          "Contractual / current balance pooled MAE ratio",
+          "le",
+          1
+        ],
+        [
+          "EA02",
+          "Contractual / current balance pooled RMSE ratio",
+          "le",
+          1
+        ],
+        [
+          "EA03",
+          "Horizon by LTV cells with contractual MAE no worse than current balance, of 25",
+          "eq",
+          25
+        ]
+      ],
+      "LGD": [
+        [
+          "LG01",
+          "Archived resolved OOT observed / expected",
+          "between",
+          [
+            0.9,
+            1.1
+          ]
+        ],
+        [
+          "LG02",
+          "Excess terminal uses under strict three-month probation before reassignment",
+          "eq",
+          0
+        ],
+        [
+          "LG03",
+          "Archived OOT zero fallbacks with nonzero monthly modification signal",
+          "eq",
+          0
+        ],
+        [
+          "LG04",
+          "Maximum excess uses across three E03D alternatives",
+          "eq",
+          0
+        ]
+      ],
+      "Lifetime PD": [
+        [
+          "LT01",
+          "Worst absolute O/E deviation from one across both cohorts at 12, 24 and 36 months, competing model",
+          "le",
+          0.2
+        ],
+        [
+          "LT02",
+          "Worst absolute 36-month prepayment rate error across cohorts",
+          "le",
+          0.05
+        ],
+        [
+          "LT03",
+          "Pooled checkpoints with competing Brier below naive, of three",
+          "eq",
+          3
+        ]
+      ],
+      "Macroeconomics": [
+        [
+          "MA01",
+          "Vasicek / historical mean rolling RMSE",
+          "le",
+          1
+        ],
+        [
+          "MA02",
+          "Vasicek origins with weak scenario ordering, of 25",
+          "eq",
+          25
+        ],
+        [
+          "MA03",
+          "Satellite / historical mean rolling RMSE",
+          "le",
+          1
+        ],
+        [
+          "MA04",
+          "Satellite origins with weak scenario ordering, of 25",
+          "eq",
+          25
+        ],
+        [
+          "MA05",
+          "Origins with documented as-released vintage identifiers, of 25",
+          "eq",
+          25
+        ]
+      ],
+      "PD": [
+        [
+          "PD01",
+          "E04 spline vs logistic Brier difference, upper 95% limit",
+          "lt",
+          0
+        ],
+        [
+          "PD02",
+          "E04 spline pooled observed / expected",
+          "between",
+          [
+            0.9,
+            1.1
+          ]
+        ],
+        [
+          "PD03",
+          "E04 spline joint calibration slope",
+          "between",
+          [
+            0.9,
+            1.1
+          ]
+        ],
+        [
+          "PD04",
+          "E09 spline AUROC drop under 30% missing cells",
+          "le",
+          0.02
+        ]
+      ],
+      "SICR": [
+        [
+          "SI01",
+          "Quarterly stage replays with a baseline allocation change",
+          "eq",
+          0
+        ],
+        [
+          "SI02",
+          "Maximum pooled reassignment share at 1.9x or 2.1x",
+          "le",
+          0.005
+        ],
+        [
+          "SI03",
+          "Distinct reporting endpoints with migration results for Jan 2022 through Mar 2025, of 39",
+          "eq",
+          39
+        ]
+      ]
+    },
+    "evidence_revision": "06544c6",
+    "legacy_csv_sha256": {
+      "reports/e01/results.csv": "b278ef8e905c6ffe414528665945b5d862f33dde18fb58ae143fa049b5e5a1d7",
+      "reports/e02/loan_overlap_diagnostics.csv": "af3df85dd40ad11c1c67ccc4484cc2fc11cd90bd13f152f80aff4a3daa55e94d",
+      "reports/e02/results_by_origin.csv": "d80b5662573c8075cc1e76503986fdd7011559bd1e16ddb24744b5846f6a5556",
+      "reports/e02/results_overall.csv": "d1e2846d2898c65cd7d662408bcc123d83eaafd11935d08243f38bd5528c6576"
+    },
+    "manifest_sha256": {
+      "e01": "fedd32284dcdda55da6023a9f50a19fc7094b0a21db0c19f3a0901b13b7c5f7b",
+      "e02": "656a398bb2ea7598db77bc265a74fcc05081f6c9374fb04c542d4d28e2940474",
+      "e03": "af4ca62c36b3cc6a29b4e5a3854b1c4715b0fe10fb499604832d6efb20bc0c3a",
+      "e03b": "156f29c07d5edcb6fa456d0ece67ffcda72e8198120ed50e7a2da5578216b014",
+      "e03c": "9467424aafc339b7dce2944e8e04b62d87b9c59fbae718341c00831b4f006686",
+      "e03d": "16846ae8fa65ce1800454158da9b8a875452c57622e2e6c35c51328105fca912",
+      "e04": "ed792e805592a5727cfaa4af845fca94bb79abd22f4e83c5b380b5e31001a5eb",
+      "e05": "e2970e509768a547894555cbdb94faca30bd3ffc9c511887aadd7566da00f266",
+      "e06": "a4b164b2ea16303a3452c56a9f5ffe055222dc49a33f9bbd258b9465410983f5",
+      "e07": "d03da8ffb861d53b3623ea1a6d2c0bb0cc4e1ee50de115a70e03be6da5815b34",
+      "e09": "4673dfe75c96d9de4cf917110f927d11a9a4a18844549f4192a4a4a2502a544f"
+    },
+    "policy": "Proposed retrospective research screens. Require every gate to pass before independent E08 approval review.",
+    "seed": 20261222,
+    "version": 1
+  },
+  "config_sha256": "cf12fba615649098d7cd3fa86b4262f8a97895ebaa36cb0ab5d67f82f7c0a32d",
+  "e08": "BLOCKED",
+  "experiments": 11,
+  "input_sha256": {
+    "docs/e02_report.md": "5d1948198d28866d4feb7dd2fd0ca0d785ad208b6fe263bb5400048b8be2bd07",
+    "docs/e03_report.md": "2bb23184faf213c5edd00cef2aba000f4f2e359f5b1be8ee51575041c8cab114",
+    "docs/e03b_report.md": "bb67d3c9fe8b6ae68ccef2cd49f4f4c653526006cef689f57ccd0372591d71c8",
+    "docs/e03c_report.md": "343008376687c11389e4a25207489396139aa78eea6d017d6713c38d92f65b3d",
+    "docs/e03d_report.md": "98f4d679f42150dcac2c2bbb0bf362e37568f10210cee62981087c12f05cd546",
+    "docs/e04_report.md": "96b0a33f33bf96ccf110603dab724a91c57d04b62a4768912d15f95719bb8280",
+    "docs/e05_report.md": "31640e1980cb6318982a072dad1bb5c1fd781eb1d91fa9fe94485c4472959ab4",
+    "docs/e06_report.md": "f5277b32b2839a9665e712bf928020654984b5baa8c4e606a24da7dfb62c1f8d",
+    "docs/e07_report.md": "64b8f282b7e0b81099f505656a4dc9ba468d7aab140e2b3bf9edfb59d2b597dc",
+    "docs/e09_report.md": "eb5695af092c2c94d2c66d89847520615ff2687eeac5414193febcd60372626b",
+    "docs/methodology.md": "b481976349eceabf507dd92668dcb0eb33582561dce0115fafbcc45005e67660",
+    "poetry.lock": "3a9e7c6cfeb6c74343bfd5bd31ec0d8e8abbd559a009381072ae5f149c819691",
+    "reports/e01/input.json": "fedd32284dcdda55da6023a9f50a19fc7094b0a21db0c19f3a0901b13b7c5f7b",
+    "reports/e01/results.csv": "b278ef8e905c6ffe414528665945b5d862f33dde18fb58ae143fa049b5e5a1d7",
+    "reports/e02/input.json": "656a398bb2ea7598db77bc265a74fcc05081f6c9374fb04c542d4d28e2940474",
+    "reports/e02/loan_overlap_diagnostics.csv": "af3df85dd40ad11c1c67ccc4484cc2fc11cd90bd13f152f80aff4a3daa55e94d",
+    "reports/e02/results_by_origin.csv": "d80b5662573c8075cc1e76503986fdd7011559bd1e16ddb24744b5846f6a5556",
+    "reports/e02/results_overall.csv": "d1e2846d2898c65cd7d662408bcc123d83eaafd11935d08243f38bd5528c6576",
+    "reports/e03/cohort_maturity_summary.csv": "85b54d3f1af0317df1b063edc394d279facf56bdfd9e8670ff70c668387c7681",
+    "reports/e03/input.json": "af4ca62c36b3cc6a29b4e5a3854b1c4715b0fe10fb499604832d6efb20bc0c3a",
+    "reports/e03/lgd_decomposition.csv": "797a6a81888f0692b60b07376c7a2894fd2f35017541adaaed45d2f5bc3a6d0a",
+    "reports/e03/lgd_maturity_and_bias.svg": "113c919228175d23cf8081f0e26fef9a8635eb75de5869ed54afe4647ac85802",
+    "reports/e03/resolution_selection_diagnostics.csv": "5eb8bba8bcb14f6c7f54a25dfb9e11786479df664ec1777c25e7a3304389db43",
+    "reports/e03b/cure_lgd_integrity.svg": "aa9ba625bd9849be6c5e4d0a21472282f702b28c4b7f9a6498be90323df25f6a",
+    "reports/e03b/input.json": "156f29c07d5edcb6fa456d0ece67ffcda72e8198120ed50e7a2da5578216b014",
+    "reports/e03b/post_cure_reconciliation.csv": "693c0056235deded020ba16fbdc415729cf3242ca76efdd545c63dd42236732b",
+    "reports/e03b/redefault_duplication_diagnostics.csv": "0ef2b93bda33836293122edd8a0f27e326d2269c97bc788130d78a0e1c088277",
+    "reports/e03b/target_sensitivity_comparison.csv": "4956accea4564c110fb6ce189526e0067c51bf5271533f2879d3b99cf2301c5e",
+    "reports/e03c/input.json": "9467424aafc339b7dce2944e8e04b62d87b9c59fbae718341c00831b4f006686",
+    "reports/e03c/probation_robustness.svg": "11bc108c88a4e839ef745f70651742f77b49100556a32716d729536b6ed6f392",
+    "reports/e03c/probation_sensitivity_summary.csv": "201756cd71c815460a4ac9e160ab53a3c900b0241bb8aada91a8caa8a583630c",
+    "reports/e03c/redefault_and_duplication_comparison.csv": "5a9698980269bf781ea65cf13a498fa40ae1e9587783e36d2a1e834801514501",
+    "reports/e03d/attribution_robustness.svg": "fe1fa34fd8f82370bed4c512ab5cb816facebc68f141eb8f079bd77e117bbe1f",
+    "reports/e03d/attribution_rules_summary.csv": "368c832ee3d69c3e9cc52b71a50b0ff00c58bb258d753883be720d86ee6d11b6",
+    "reports/e03d/cash_flow_uniqueness_audit.csv": "dbeacb938d76b091ce422ada661462b561ef52f4f8b3643dc7226c1ebedf8151",
+    "reports/e03d/input.json": "16846ae8fa65ce1800454158da9b8a875452c57622e2e6c35c51328105fca912",
+    "reports/e03d/matched_sample_comparison.csv": "22f34a5eedc50b5f5ecc2d4d2cca7f9c1ba0616dc7110db510aa9c91a8738978",
+    "reports/e04/e04_performance_and_xai.svg": "c626212aebebbbfcfbf13c065a32e906fc37fff18013c7548612029efefee752",
+    "reports/e04/explanation_stability.csv": "466e5d9ab7896987f1fea4d4992d9f15039dacea8d72201f5d57ce253ab07d09",
+    "reports/e04/input.json": "ed792e805592a5727cfaa4af845fca94bb79abd22f4e83c5b380b5e31001a5eb",
+    "reports/e04/model_comparison.csv": "cc98d0b0f6ed192d3e33a00fe738c50b76a25f16dd9403379f7c914c31e544d4",
+    "reports/e04/temporal_metrics_by_year.csv": "a0a6bd7aea4e919af10436fb7112d7f8ee29c0aba82ba3841742f367941d5858",
+    "reports/e05/competing_risks_summary.csv": "ad015bf933fa019f1e3cd3d5758eb3ad9df11b9b1fe5b304c094b6c6e8b8942e",
+    "reports/e05/input.json": "e2970e509768a547894555cbdb94faca30bd3ffc9c511887aadd7566da00f266",
+    "reports/e05/lifetime_pd_comparison.csv": "11fa07e361a324f0d70141c20e2e1c9b615158223a5ef3758a1c89bfc5e92526",
+    "reports/e05/survival_curves.svg": "48cc58d0286a33fcaaeda4f1abfd0896d0620316716bd0b3cb7468b93827473a",
+    "reports/e06/input.json": "a4b164b2ea16303a3452c56a9f5ffe055222dc49a33f9bbd258b9465410983f5",
+    "reports/e06/macro_forecast_comparison.svg": "0e183f5aea426ab96c69e8af46d353eb82226c0bf93f6a0d2d76519018eea3e3",
+    "reports/e06/macro_rolling_eval.csv": "e8434b5eee13f89b6badb7aa52067d82882f2ba537cc0b459681a308c31690b8",
+    "reports/e06/scenario_sensitivity.csv": "1a0399cbc1adb045bd902f5303c46cc8e3b2420559c5dd0b12a8a85527e9ce7b",
+    "reports/e07/ead_segment_horizon_eval.csv": "93a04c9be182225c547576616a58b9acd4eb554573d8846d0efa030e04d52ac5",
+    "reports/e07/ead_sicr_robustness.svg": "ee4ae1743b982742ae50940bc57ff6fa5e15b8b269f16e88c05720bcb331563f",
+    "reports/e07/input.json": "d03da8ffb861d53b3623ea1a6d2c0bb0cc4e1ee50de115a70e03be6da5815b34",
+    "reports/e07/sicr_threshold_sensitivity.csv": "6f2d95bb0110182eba9b9b8dd3bcca5b12147a1fc8a79299f96e6f147ca01b30",
+    "reports/e09/abstention_tradeoff.csv": "cbec1b898d5e064e87c52afe7a75b26554c9ae3f7385b5a5191b551bbf031abf",
+    "reports/e09/e09_robustness.svg": "15205e5bec02901ad318d2410266ec1303c09f8c28cfc859321e07ad3e7b2b53",
+    "reports/e09/input.json": "4673dfe75c96d9de4cf917110f927d11a9a4a18844549f4192a4a4a2502a544f",
+    "reports/e09/narrative_guardrail_audit.csv": "6763bfb1007f934e604bd71cb2a7b5b75c9e731321b07f3799f7338a29d11772",
+    "reports/e09/perturbation_robustness.csv": "c212fbe5e7e6cc10ba1e525860b53d692b991afa6f7b415fb202c410e443f074",
+    "research/experiments/evidence.py": "a056350ba3a25588260b47f31d5a94e1317c55d615ae3a32a09f035989f98a40"
+  },
+  "output_sha256": {
+    "experiment_synthesis_matrix.csv": "18bc46b417048fe255aa47a60b6af28ccf3c983201e24eae56c1cf461865febc",
+    "validation_gates.csv": "ddfbd7e1a21d63163f95527eb2565000475b4fa7cd2f9afa2c843154b7468c40"
+  },
+  "pandas": "2.3.3"
+}

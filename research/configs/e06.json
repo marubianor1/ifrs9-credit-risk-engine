@@ -1,0 +1,8 @@
+{
+ "version": 1, "seed": 20261222,
+ "source": "artifacts/pd/pd_behavioural_qe_v1/pd_predictions.parquet",
+ "macro": "artifacts/forward_looking/forward_looking_pd_behavioural_qe_v1/macro_quarterly.csv",
+ "settings": "config/forward_looking.yaml",
+ "first_origin": "2019-03-01", "last_origin": "2025-03-01",
+ "outcomes_through": "2026-03-01", "publication_days": 90
+}

@@ -1,0 +1,7 @@
+{
+ "version": 1, "seed": 20261222, "percent": 8,
+ "monthly": "data/silver/freddie/performance/*/*.parquet",
+ "static": "data/gold/freddie/loan_static/*/*.parquet",
+ "fit_cutoff": "2020-12-01", "cutoff": "2026-03-01",
+ "first_test_year": 2021, "last_test_year": 2022, "months": 36
+}

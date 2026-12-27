@@ -1,0 +1,77 @@
+{
+  "code_sha256": "b926e06277f35b6c6592aacd5c7dafbc8c3755aed51110ef774d9c7d45216af3",
+  "config": {
+    "alpha": 0.05,
+    "block_lengths": [
+      2,
+      3,
+      4
+    ],
+    "bootstrap": "Ordinary overlapping moving blocks without wrap. Truncate to 13 quarters. Paired percentile 95% intervals.",
+    "contrasts": [
+      [
+        "spline_rolling_intercept_12m",
+        "spline_frozen"
+      ],
+      [
+        "spline_rolling_platt_12m",
+        "spline_frozen"
+      ],
+      [
+        "spline_rolling_intercept_12m",
+        "logistic_frozen"
+      ],
+      [
+        "spline_rolling_intercept_12m",
+        "spline_rolling_platt_12m"
+      ]
+    ],
+    "design": "Local specification before E12 calculation. E11 results already inspected. Retrospective and conditional on fitted forecasts.",
+    "diagnostic_lags": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "estimand": "Snapshot-weighted paired mean loss, first strategy minus second. Equal-quarter sensitivity.",
+    "hac_lags": 3,
+    "margins": {
+      "brier": 6e-05,
+      "log_loss": 0.00035
+    },
+    "parent": "reports/e11/input.json",
+    "parent_commit": "f26a7f3",
+    "rationale": "Approximately 1% of E11 frozen spline loss per snapshot, rounded to one significant digit for Brier and two for log loss. Research tolerance only, with no monetary validation.",
+    "resamples": 20000,
+    "seed": 20261222,
+    "tost": "Last contrast only. Bartlett HAC standard error, approximate t reference with 12 df. Require both one-sided p-values below alpha for each loss and both losses for joint equivalence.",
+    "version": 1
+  },
+  "config_sha256": "cab829e9f7f8f74a460e07fb0abacab9bb01ecee7e7a73b31cf138482d726e10",
+  "duckdb_settings": {
+    "memory_limit": "512MB",
+    "threads": 1
+  },
+  "helper_sha256": "a056350ba3a25588260b47f31d5a94e1317c55d615ae3a32a09f035989f98a40",
+  "input_sha256": {
+    "poetry.lock": "3a9e7c6cfeb6c74343bfd5bd31ec0d8e8abbd559a009381072ae5f149c819691",
+    "reports/e11/input.json": "b95f66be0d8423dacc6db255e36e9e1d5895683d3b41056775e338b23ba5af21",
+    "reports/e11/results_by_origin.csv": "d43b05054837748ef3b78ccb86fd8c0f291f24ebcb74c5af9ec333394a542c16",
+    "reports/e11/results_overall.csv": "86b0cdf70caf137a6faf922687791b549ffba8457e801c803b3d1f9f574764c4",
+    "research/experiments/e11.py": "91dd7b635e9e583d2534ba410798d22c3b9408bdf4b33d9029584f502da038df"
+  },
+  "joint_equivalence": true,
+  "output_sha256": {
+    "block_bootstrap_cis.csv": "521d61307a3aaab96897176ca08462b409fde5219527d098743298068e459799",
+    "e12_inference_comparison.svg": "23a400c5b47d45938e87bb0161b3fb213ca8a4e42189b9a898d337b30d544778",
+    "temporal_dependence_diagnostics.csv": "665182237d63ba0ac2fe3507181474985118841d6fcf510955fccc3b02a71bbe",
+    "tost_equivalence.csv": "f0a8b8c96766e2c475ff7ca9637bdbfd08c816f16712a68be4cf3dadc749270e"
+  },
+  "python": "3.11.4",
+  "scipy": "1.17.1",
+  "versions": {
+    "duckdb": "1.5.5",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3"
+  }
+}

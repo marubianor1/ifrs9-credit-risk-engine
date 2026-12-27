@@ -89,3 +89,164 @@ historical_data*.zip
 !tests/fixtures/**/*.csv
 !tests/fixtures/**/*.txt
 !deployment/**
+
+# Reviewed aggregate research outputs
+!reports/e01/
+reports/e01/*
+!reports/e01/input.json
+!reports/e01/rates.svg
+!reports/e01/results.csv
+
+# E02 aggregate evidence only
+!reports/e02/
+reports/e02/*
+!reports/e02/results_overall.csv
+!reports/e02/results_by_origin.csv
+!reports/e02/loan_overlap_diagnostics.csv
+!reports/e02/input.json
+!reports/e02/calibration_drift.svg
+
+# E03 aggregate diagnostics
+!reports/e03/
+reports/e03/*
+!reports/e03/cohort_maturity_summary.csv
+!reports/e03/lgd_decomposition.csv
+!reports/e03/resolution_selection_diagnostics.csv
+!reports/e03/input.json
+!reports/e03/lgd_maturity_and_bias.svg
+
+# E03B aggregated forensic audit
+!reports/e03b/
+reports/e03b/*
+!reports/e03b/post_cure_reconciliation.csv
+!reports/e03b/redefault_duplication_diagnostics.csv
+!reports/e03b/target_sensitivity_comparison.csv
+!reports/e03b/input.json
+!reports/e03b/cure_lgd_integrity.svg
+
+# E03C aggregate probation sensitivity
+!reports/e03c/
+reports/e03c/*
+!reports/e03c/probation_sensitivity_summary.csv
+!reports/e03c/redefault_and_duplication_comparison.csv
+!reports/e03c/input.json
+!reports/e03c/probation_robustness.svg
+
+# E03D aggregate outputs
+!reports/e03d/
+reports/e03d/*
+!reports/e03d/attribution_rules_summary.csv
+!reports/e03d/matched_sample_comparison.csv
+!reports/e03d/cash_flow_uniqueness_audit.csv
+!reports/e03d/input.json
+!reports/e03d/attribution_robustness.svg
+
+# E04 aggregate results
+!reports/e04/
+reports/e04/*
+!reports/e04/model_comparison.csv
+!reports/e04/temporal_metrics_by_year.csv
+!reports/e04/explanation_stability.csv
+!reports/e04/input.json
+!reports/e04/e04_performance_and_xai.svg
+
+# E06 rolling forecasts
+!reports/e06/
+reports/e06/*
+!reports/e06/macro_rolling_eval.csv
+!reports/e06/scenario_sensitivity.csv
+!reports/e06/input.json
+!reports/e06/macro_forecast_comparison.svg
+
+# E05 aggregate evidence
+!reports/e05/
+reports/e05/*
+!reports/e05/lifetime_pd_comparison.csv
+!reports/e05/competing_risks_summary.csv
+!reports/e05/input.json
+!reports/e05/survival_curves.svg
+
+# E07 aggregate evidence
+!reports/e07/
+reports/e07/*
+!reports/e07/ead_segment_horizon_eval.csv
+!reports/e07/sicr_threshold_sensitivity.csv
+!reports/e07/input.json
+!reports/e07/ead_sicr_robustness.svg
+
+# E09 aggregate audit
+!reports/e09/
+reports/e09/*
+!reports/e09/perturbation_robustness.csv
+!reports/e09/abstention_tradeoff.csv
+!reports/e09/narrative_guardrail_audit.csv
+!reports/e09/input.json
+!reports/e09/e09_robustness.svg
+
+# E10 synthesis and decision record
+!reports/e10/
+reports/e10/*
+!reports/e10/experiment_synthesis_matrix.csv
+!reports/e10/validation_gates.csv
+!reports/e10/input.json
+
+# E11 aggregate recalibration study
+!reports/e11/
+reports/e11/*
+!reports/e11/results_overall.csv
+!reports/e11/results_by_origin.csv
+!reports/e11/loan_disjoint_sensitivity.csv
+!reports/e11/input.json
+!reports/e11/e11_spline_recalibration.svg
+
+# E12 aggregate inference only
+!reports/e12/
+reports/e12/*
+!reports/e12/temporal_dependence_diagnostics.csv
+!reports/e12/block_bootstrap_cis.csv
+!reports/e12/tost_equivalence.csv
+!reports/e12/input.json
+!reports/e12/e12_inference_comparison.svg
+
+# E13 aggregate recovery diagnostics
+!reports/e13/
+reports/e13/*
+!reports/e13/survival_lgd_summary.csv
+!reports/e13/cohort_calibration_comparison.csv
+!reports/e13/input.json
+!reports/e13/e13_survival_lgd.svg
+
+# E14 aggregate factor diagnostics
+!reports/e14/
+reports/e14/*
+!reports/e14/vasicek_rho_sensitivity.csv
+!reports/e14/extreme_origin_decomposition.csv
+!reports/e14/input.json
+!reports/e14/e14_vasicek_diagnostic.svg
+
+# E15 aggregate macro diagnostics
+!reports/e15/
+reports/e15/*
+!reports/e15/macro_index_comparison.csv
+!reports/e15/predictor_support_audit.csv
+!reports/e15/scenario_ordering_summary.csv
+!reports/e15/input.json
+!reports/e15/e15_macro_index_diagnostic.svg
+
+# Public literature metadata only
+!docs/research/literature_matrix.csv
+
+# Aggregate E16 research tables
+!reports/e16/
+reports/e16/*
+!reports/e16/*.csv
+!reports/e16/input.json
+!reports/e16/e16_lgd_identification.svg
+
+# Axis 4 aggregate simulation results only
+!reports/axis_04_human_ai/
+reports/axis_04_human_ai/*
+!reports/axis_04_human_ai/policy_comparison.csv
+!reports/axis_04_human_ai/sensitivity_grid.csv
+!reports/axis_04_human_ai/input.json
+!reports/axis_04_human_ai/axis_04_delegation_tradeoffs.svg

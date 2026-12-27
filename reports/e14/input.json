@@ -1,0 +1,54 @@
+{
+  "code_sha256": "948e9715505edb1986ee0b7623653c5e6e11ffcc745d6779b0d496666d6b13cf",
+  "config": {
+    "design": "Retrospective 25-origin factorial sensitivity. Refit the systematic factor for every rho. Separate frozen-factor bridge for attribution. Clip only forecast factors. Fixed 15% is an illustrative Basel-style mortgage benchmark.",
+    "extreme": "2020-12-01",
+    "factor_caps": [
+      2,
+      3
+    ],
+    "fixed_rho": 0.15,
+    "parent": "reports/e06/input.json",
+    "reference": "reports/e06/macro_rolling_eval.csv",
+    "regularization_weight": 0.5,
+    "rho_bounds": [
+      0.03,
+      0.2
+    ],
+    "seed": 20261222,
+    "version": 1,
+    "winsor_quantiles": [
+      0.05,
+      0.95
+    ]
+  },
+  "config_sha256": "be35e1dd845eb4b249f9a7b26e895617bf0e14bac1723cbd1b5f8b077f4a9d80",
+  "duckdb_settings": {
+    "memory_limit": "512MB",
+    "threads": 1
+  },
+  "helper_sha256": "a056350ba3a25588260b47f31d5a94e1317c55d615ae3a32a09f035989f98a40",
+  "input_sha256": {
+    "artifacts/forward_looking/forward_looking_pd_behavioural_qe_v1/macro_quarterly.csv": "ffbc334c3cd845fe00825fb2a29e85a7956dcb504c47f03fa253c0ce9cfbfd8f",
+    "artifacts/pd/pd_behavioural_qe_v1/pd_predictions.parquet": "480b989fd0fd7b1e515d1fc4f1a5219eda11afb710be7881d8457e7826c423cb",
+    "config/forward_looking.yaml": "9e41069e0f20bd90ff5a6db835c3fd4b81a74b60c901fd34f9156d4a2f069318",
+    "poetry.lock": "3a9e7c6cfeb6c74343bfd5bd31ec0d8e8abbd559a009381072ae5f149c819691",
+    "reports/e06/input.json": "a4b164b2ea16303a3452c56a9f5ffe055222dc49a33f9bbd258b9465410983f5",
+    "reports/e06/macro_rolling_eval.csv": "e8434b5eee13f89b6badb7aa52067d82882f2ba537cc0b459681a308c31690b8",
+    "research/experiments/e06.py": "f22bef23bab4ed379e0f93b1c34d3744737c69934ab19a73f174009f3b60b20e",
+    "src/ifrs9/macro/config.py": "79531bf9852ef9ec3ad136ddd41c47063cf12a453088855dab638822a2941b06",
+    "src/ifrs9/macro/forward_looking.py": "45380ffa4b2426270feb2051236aaab1403f416ae7d6a5204ab0c42cd5b61573"
+  },
+  "output_sha256": {
+    "e14_vasicek_diagnostic.svg": "2cd71f23a0cfea8ff6e105513ed432a0617467a9604c1f2d00330dc602555127",
+    "extreme_origin_decomposition.csv": "47e71e6be258d694f58a00e547f1b585204838f8e9e176168ae8594a61d0c0c1",
+    "vasicek_rho_sensitivity.csv": "6d294bfd0ee51b82e0819c610fc193725c04df8f0bae2bda853f99a8dc52920e"
+  },
+  "python": "3.11.4",
+  "sklearn": "1.9.1",
+  "versions": {
+    "duckdb": "1.5.5",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3"
+  }
+}

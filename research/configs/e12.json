@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "seed": 20261222,
+  "parent_commit": "f26a7f3",
+  "parent": "reports/e11/input.json",
+  "design": "Local specification before E12 calculation. E11 results already inspected. Retrospective and conditional on fitted forecasts.",
+  "estimand": "Snapshot-weighted paired mean loss, first strategy minus second. Equal-quarter sensitivity.",
+  "contrasts": [
+    ["spline_rolling_intercept_12m", "spline_frozen"],
+    ["spline_rolling_platt_12m", "spline_frozen"],
+    ["spline_rolling_intercept_12m", "logistic_frozen"],
+    ["spline_rolling_intercept_12m", "spline_rolling_platt_12m"]
+  ],
+  "hac_lags": 3,
+  "diagnostic_lags": [1, 2, 3, 4],
+  "block_lengths": [2, 3, 4],
+  "resamples": 20000,
+  "bootstrap": "Ordinary overlapping moving blocks without wrap. Truncate to 13 quarters. Paired percentile 95% intervals.",
+  "alpha": 0.05,
+  "margins": {"brier": 0.00006, "log_loss": 0.00035},
+  "rationale": "Approximately 1% of E11 frozen spline loss per snapshot, rounded to one significant digit for Brier and two for log loss. Research tolerance only, with no monetary validation.",
+  "tost": "Last contrast only. Bartlett HAC standard error, approximate t reference with 12 df. Require both one-sided p-values below alpha for each loss and both losses for joint equivalence."
+}

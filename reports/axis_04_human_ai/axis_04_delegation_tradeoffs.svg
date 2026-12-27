@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="440" viewBox="0 0 1100 440" role="img">
+<title>Intervention cost and simulated reviewer workload</title><rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" font-size="15" fill="#19344d">
+<text x="30" y="42" font-size="25" font-weight="bold">Intervention cost and simulated reviewer workload</text>
+<text x="30" y="74">Mature E11 snapshots · simulated behaviour · 5% constrained capacity</text>
+<text x="30" y="125" font-size="18">Mean cost per snapshot</text>
+<text x="30" y="186.0">Human proxy</text>
+<rect x="190" y="170.0" width="235.000" height="21" fill="#285979"/>
+<text x="435.000" y="186.0">0.18212</text>
+<text x="30" y="233.0">AI only</text>
+<rect x="190" y="217.0" width="123.649" height="21" fill="#007568"/>
+<text x="323.649" y="233.0">0.09582</text>
+<text x="30" y="280.0">Random</text>
+<rect x="190" y="264.0" width="129.154" height="21" fill="#007568"/>
+<text x="329.154" y="280.0">0.10009</text>
+<text x="30" y="327.0">Confidence</text>
+<rect x="190" y="311.0" width="140.284" height="21" fill="#007568"/>
+<text x="340.284" y="327.0">0.10872</text>
+<text x="30" y="374.0">Verification</text>
+<rect x="190" y="358.0" width="141.429" height="21" fill="#007568"/>
+<text x="341.429" y="374.0">0.10960</text>
+<text x="570" y="125" font-size="18">Share reviewed</text>
+<text x="570" y="186.0">Human proxy</text>
+<rect x="730" y="170.0" width="235.000" height="21" fill="#285979"/>
+<text x="975.000" y="186.0">100.00%</text>
+<text x="570" y="233.0">AI only</text>
+<rect x="730" y="217.0" width="0.000" height="21" fill="#007568"/>
+<text x="740.000" y="233.0">0.00%</text>
+<text x="570" y="280.0">Random</text>
+<rect x="730" y="264.0" width="11.739" height="21" fill="#007568"/>
+<text x="751.739" y="280.0">5.00%</text>
+<text x="570" y="327.0">Confidence</text>
+<rect x="730" y="311.0" width="11.739" height="21" fill="#007568"/>
+<text x="751.739" y="327.0">5.00%</text>
+<text x="570" y="374.0">Verification</text>
+<rect x="730" y="358.0" width="9.547" height="21" fill="#007568"/>
+<text x="749.547" y="374.0">4.06%</text>
+</g></svg>

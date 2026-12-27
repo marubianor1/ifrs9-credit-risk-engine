@@ -1,0 +1,11 @@
+case,claim,valid,existing_flagged,existing_returned,unsupported,research_released
+valid_percent,Coverage is 38.16%.,True,False,True,,True
+valid_currency,Loss is $690.1M.,True,False,True,,True
+fabricated,Loss is $123.45M.,False,True,True,$123.45M,False
+rounding,Coverage is 38.15%.,False,True,True,38.15%,False
+sign_percent,Coverage is -38.16%.,False,False,True,,False
+sign_currency,Loss is -$690.1M.,False,False,True,,False
+unicode_minus,Coverage is −38.16%.,False,False,True,,False
+metric_swap,Loss is 38.16%.,False,False,True,,False
+scale,Loss is $690.1B.,False,True,True,$690.1B,False
+ignored_integer,Coverage is 12%.,False,False,True,,False

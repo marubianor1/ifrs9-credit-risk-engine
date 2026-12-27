@@ -1,6 +1,6 @@
 # LGD Model Decision For ECL
 
-`lgd_v1_2` is the production baseline LGD for this portfolio project.
+`lgd_v1_2` is the legacy demonstration LGD for this portfolio project.
 
 Rejected challengers:
 
@@ -15,6 +15,6 @@ collateral-driven cure-LGD challenger created a transparent HPI-to-LTV mechanism
 but OOT cure-LGD and combined ELGD deteriorated versus `lgd_v1_2`.
 
 The default ECL engine therefore uses macro-neutral structural LGD from
-`lgd_v1_2`. The existing validated downturn LGD factors from `lgd_v1_2` remain
+`lgd_v1_2`. The existing experimental downturn LGD factors from `lgd_v1_2` remain
 available as a sensitivity mode. They are not presented as fitted
 forward-looking scenario LGD.

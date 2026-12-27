@@ -1,0 +1,81 @@
+{
+  "config": {
+    "alternatives": {
+      "b": [
+        -0.5,
+        0.5
+      ],
+      "capacity": [
+        0.01,
+        0.1
+      ],
+      "cost": [
+        0,
+        0.1
+      ],
+      "fn": [
+        5,
+        50
+      ],
+      "s": [
+        0,
+        1
+      ],
+      "w": [
+        0.5,
+        1
+      ]
+    },
+    "base": {
+      "b": 0,
+      "capacity": 0.05,
+      "cost": 0.02,
+      "fn": 20,
+      "s": 0.5,
+      "w": 0
+    },
+    "blocks": [
+      2,
+      3,
+      4
+    ],
+    "bootstrap_draws": 20000,
+    "design": "Simulated behaviour only. One change per scenario. Human-only is unconstrained. False alarms cost one unit. No causal intervention effect.",
+    "metrics": "Counts averaged over paired draws. Review rate includes all human work. Escalation excludes human-only. Overrides are action changes vs AI. Error capture is share of A squared error reviewed. Retained Brier uses A. Cost per correction is review expenditure divided by gross corrected AI errors. Negative break-even prices require a subsidy. Blank denotes undefined.",
+    "replications": 200,
+    "seed": 20261222,
+    "version": 1
+  },
+  "duckdb_settings": {
+    "memory_limit": "512MB",
+    "threads": 1
+  },
+  "input_sha256": {
+    "poetry.lock": "3a9e7c6cfeb6c74343bfd5bd31ec0d8e8abbd559a009381072ae5f149c819691",
+    "reports/e11/input.json": "b95f66be0d8423dacc6db255e36e9e1d5895683d3b41056775e338b23ba5af21",
+    "reports/e12/input.json": "1a3115e9ef7205a4ae9abbfab29a9f1491930d939e2e00ce866002c46e62e347",
+    "research/axis_04_human_ai/config.json": "b5f2b62277a52e6f8c073efc232451fdd962d208b8c475b16fbc736073e1931e",
+    "research/axis_04_human_ai/protocol.md": "b2cab2aeaf8ca96c8ff139608b0c7bb7ccc9fbc3d39fc2f57533d6dac7a6713b",
+    "research/axis_04_human_ai/run_simulation.py": "ef9be30e091310bea4bbaae3fff303934303248773f31b35d76776aa076533ad"
+  },
+  "output_sha256": {
+    "axis_04_delegation_tradeoffs.svg": "8a9ad32fba846b5e268e8e3f24d12d8835957fd110b12316cbd3874a945036a1",
+    "policy_comparison.csv": "18e6b559f7f73cffe812606fed316de4413f58f07b631610173b0c5e5315b5b4",
+    "sensitivity_grid.csv": "f2f54f73295741bc0e1907008716faa5b201a97730ec58f0b1babc79e653b822"
+  },
+  "sample": {
+    "loans": 10917,
+    "origins": 13,
+    "positives": 685,
+    "snapshots": 101435
+  },
+  "status": "Simulated reviewers only. Ethics approval required before participant research.",
+  "verification_promising": false,
+  "versions": {
+    "duckdb": "1.5.5",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.1"
+  }
+}

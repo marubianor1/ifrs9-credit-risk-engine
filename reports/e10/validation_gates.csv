@@ -1,0 +1,26 @@
+component,gate_id,measure,operator,threshold,observed,evidence_type,status,evidence_csv,component_status
+PD,PD01,"E04 spline vs logistic Brier difference, upper 95% limit",lt,0,-0.000233593657,measured,PASS,reports/e04/model_comparison.csv,FAIL
+PD,PD02,E04 spline pooled observed / expected,between,"[0.9, 1.1]",0.422353735069,measured,FAIL,reports/e04/model_comparison.csv,FAIL
+PD,PD03,E04 spline joint calibration slope,between,"[0.9, 1.1]",1.05908045948,measured,PASS,reports/e04/model_comparison.csv,FAIL
+PD,PD04,E09 spline AUROC drop under 30% missing cells,le,0.02,0.040269859267,measured,FAIL,reports/e09/perturbation_robustness.csv,FAIL
+Lifetime PD,LT01,"Worst absolute O/E deviation from one across both cohorts at 12, 24 and 36 months, competing model",le,0.2,1.84877520641,measured,FAIL,reports/e05/lifetime_pd_comparison.csv,FAIL
+Lifetime PD,LT02,Worst absolute 36-month prepayment rate error across cohorts,le,0.05,0.115536582037,measured,FAIL,reports/e05/competing_risks_summary.csv,FAIL
+Lifetime PD,LT03,"Pooled checkpoints with competing Brier below naive, of three",eq,3,3,measured,PASS,reports/e05/lifetime_pd_comparison.csv,FAIL
+LGD,LG01,Archived resolved OOT observed / expected,between,"[0.9, 1.1]",0.520617668251,measured,FAIL,reports/e03/resolution_selection_diagnostics.csv,FAIL
+LGD,LG02,Excess terminal uses under strict three-month probation before reassignment,eq,0,2043,measured,FAIL,reports/e03d/cash_flow_uniqueness_audit.csv,FAIL
+LGD,LG03,Archived OOT zero fallbacks with nonzero monthly modification signal,eq,0,2929,measured,FAIL,reports/e03b/post_cure_reconciliation.csv,FAIL
+LGD,LG04,Maximum excess uses across three E03D alternatives,eq,0,0,measured,PASS,reports/e03d/cash_flow_uniqueness_audit.csv,FAIL
+EAD,EA01,Contractual / current balance pooled MAE ratio,le,1,0.252108892813,measured,PASS,reports/e07/ead_segment_horizon_eval.csv,FAIL
+EAD,EA02,Contractual / current balance pooled RMSE ratio,le,1,0.496218848003,measured,PASS,reports/e07/ead_segment_horizon_eval.csv,FAIL
+EAD,EA03,"Horizon by LTV cells with contractual MAE no worse than current balance, of 25",eq,25,15,measured,FAIL,reports/e07/ead_segment_horizon_eval.csv,FAIL
+SICR,SI01,Quarterly stage replays with a baseline allocation change,eq,0,0,measured,PASS,reports/e07/sicr_threshold_sensitivity.csv,FAIL
+SICR,SI02,Maximum pooled reassignment share at 1.9x or 2.1x,le,0.005,0,measured,PASS,reports/e07/sicr_threshold_sensitivity.csv,FAIL
+SICR,SI03,"Distinct reporting endpoints with migration results for Jan 2022 through Mar 2025, of 39",eq,39,13,coverage,FAIL,reports/e07/sicr_threshold_sensitivity.csv,FAIL
+Macroeconomics,MA01,Vasicek / historical mean rolling RMSE,le,1,14.7756971903,measured,FAIL,reports/e06/macro_rolling_eval.csv,FAIL
+Macroeconomics,MA02,"Vasicek origins with weak scenario ordering, of 25",eq,25,25,measured,PASS,reports/e06/scenario_sensitivity.csv,FAIL
+Macroeconomics,MA03,Satellite / historical mean rolling RMSE,le,1,1.0084307998,measured,FAIL,reports/e06/macro_rolling_eval.csv,FAIL
+Macroeconomics,MA04,"Satellite origins with weak scenario ordering, of 25",eq,25,8,measured,FAIL,reports/e06/scenario_sensitivity.csv,FAIL
+Macroeconomics,MA05,"Origins with documented as-released vintage identifiers, of 25",eq,25,0,coverage,FAIL,reports/e06/macro_rolling_eval.csv,FAIL
+AI Reporting Guardrails,AI01,"Invalid narratives flagged by existing generator, of eight",eq,8,3,measured,FAIL,reports/e09/narrative_guardrail_audit.csv,FAIL
+AI Reporting Guardrails,AI02,Invalid narratives returned by existing generator,eq,0,8,measured,FAIL,reports/e09/narrative_guardrail_audit.csv,FAIL
+AI Reporting Guardrails,AI03,"Valid controls returned unflagged, of two",eq,2,2,measured,PASS,reports/e09/narrative_guardrail_audit.csv,FAIL

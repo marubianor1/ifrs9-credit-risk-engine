@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "seed": 20261222,
+  "parent": "research/configs/e03d.json",
+  "ownership": "last_episode_only",
+  "months": 36,
+  "balance_split": 200000,
+  "design": "Fit on a separate replay ending December 2021. Group at default by balance. Evaluate January 2022 through March 2025 entries at the March 2026 cutoff.",
+  "survival": "Marked discrete product limit through 36 months, conditional on resolution by horizon. Retain recorded zero fallback for sensitivity.",
+  "two_part": "Mature resolved history only. Separate other terminal exits, then model cure vs liquidation. Exclude cure fallback from severity, never from cure incidence.",
+  "inference": "Episode-weighted, loan-clustered normal 95% intervals conditional on fitted forecasts."
+}

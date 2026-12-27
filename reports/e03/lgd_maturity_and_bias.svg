@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="490" viewBox="0 0 1020 490" role="img">
+<title>OOT resolution shares and resolved LGD by workout duration</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" font-size="14" fill="#182e43">
+<text x="35" y="38" font-size="24" font-weight="bold">Workouts and LGD</text>
+<text x="35" y="66">OOT defaults · equal weights · n = resolved episodes</text>
+<text x="78" y="111" font-size="18">A   Resolution by default year</text>
+<path d="M78 359.0h400" stroke="#d4dee6"/>
+<text x="69" y="364.0" text-anchor="end">0%</text>
+<path d="M78 306.5h400" stroke="#d4dee6"/>
+<text x="69" y="311.5" text-anchor="end">25%</text>
+<path d="M78 254.0h400" stroke="#d4dee6"/>
+<text x="69" y="259.0" text-anchor="end">50%</text>
+<path d="M78 201.5h400" stroke="#d4dee6"/>
+<text x="69" y="206.5" text-anchor="end">75%</text>
+<path d="M78 149.0h400" stroke="#d4dee6"/>
+<text x="69" y="154.0" text-anchor="end">100%</text>
+<text x="128.0" y="383" text-anchor="middle">2022</text>
+<text x="128.0" y="403" text-anchor="middle">n=1,889</text>
+<rect x="111.0" y="150.11" width="34" height="208.89" fill="#325771"/>
+<text x="128.0" y="143.11" text-anchor="middle" font-size="12">99.5</text>
+<text x="228.0" y="383" text-anchor="middle">2023</text>
+<text x="228.0" y="403" text-anchor="middle">n=2,157</text>
+<rect x="211.0" y="153.29" width="34" height="205.71" fill="#325771"/>
+<text x="228.0" y="146.29" text-anchor="middle" font-size="12">98.0</text>
+<text x="328.0" y="383" text-anchor="middle">2024</text>
+<text x="328.0" y="403" text-anchor="middle">n=2,754</text>
+<rect x="311.0" y="164.73" width="34" height="194.27" fill="#325771"/>
+<text x="328.0" y="157.73" text-anchor="middle" font-size="12">92.5</text>
+<text x="428.0" y="383" text-anchor="middle">2025</text>
+<text x="428.0" y="403" text-anchor="middle">n=752</text>
+<rect x="411.0" y="178.11" width="34" height="180.89" fill="#325771"/>
+<text x="428.0" y="171.11" text-anchor="middle" font-size="12">86.1</text>
+<text x="576" y="111" font-size="18">B   LGD by months to resolution</text>
+<path d="M576 359.0h400" stroke="#d4dee6"/>
+<text x="567" y="364.0" text-anchor="end">0%</text>
+<path d="M576 306.5h400" stroke="#d4dee6"/>
+<text x="567" y="311.5" text-anchor="end">25%</text>
+<path d="M576 254.0h400" stroke="#d4dee6"/>
+<text x="567" y="259.0" text-anchor="end">50%</text>
+<path d="M576 201.5h400" stroke="#d4dee6"/>
+<text x="567" y="206.5" text-anchor="end">75%</text>
+<path d="M576 149.0h400" stroke="#d4dee6"/>
+<text x="567" y="154.0" text-anchor="end">100%</text>
+<text x="626.0" y="383" text-anchor="middle">0-11</text>
+<text x="626.0" y="403" text-anchor="middle">n=6,425</text>
+<rect x="590.0" y="278.52" width="34" height="80.48" fill="#ae4617"/>
+<text x="607.0" y="271.52" text-anchor="middle" font-size="12">38.3</text>
+<rect x="628.0" y="318.22" width="34" height="40.78" fill="#00776c"/>
+<text x="645.0" y="311.22" text-anchor="middle" font-size="12">19.4</text>
+<text x="726.0" y="383" text-anchor="middle">12-23</text>
+<text x="726.0" y="403" text-anchor="middle">n=1,013</text>
+<rect x="690.0" y="278.47" width="34" height="80.53" fill="#ae4617"/>
+<text x="707.0" y="271.47" text-anchor="middle" font-size="12">38.3</text>
+<rect x="728.0" y="312.76" width="34" height="46.24" fill="#00776c"/>
+<text x="745.0" y="305.76" text-anchor="middle" font-size="12">22.0</text>
+<text x="826.0" y="383" text-anchor="middle">24-35</text>
+<text x="826.0" y="403" text-anchor="middle">n=105</text>
+<rect x="790.0" y="279.01" width="34" height="79.99" fill="#ae4617"/>
+<text x="807.0" y="272.01" text-anchor="middle" font-size="12">38.1</text>
+<rect x="828.0" y="296.92" width="34" height="62.08" fill="#00776c"/>
+<text x="845.0" y="289.92" text-anchor="middle" font-size="12">29.6</text>
+<text x="926.0" y="383" text-anchor="middle">36+</text>
+<text x="926.0" y="403" text-anchor="middle">n=9</text>
+<rect x="890.0" y="280.40" width="34" height="78.60" fill="#ae4617"/>
+<text x="907.0" y="273.40" text-anchor="middle" font-size="12">37.4</text>
+<rect x="928.0" y="245.62" width="34" height="113.38" fill="#00776c"/>
+<text x="945.0" y="238.62" text-anchor="middle" font-size="12">54.0</text>
+<rect x="80" y="440" width="16" height="16" fill="#325771"/><text x="104" y="454">Resolved share</text>
+<rect x="600" y="440" width="16" height="16" fill="#ae4617"/><text x="624" y="454">Predicted</text>
+<rect x="790" y="440" width="16" height="16" fill="#00776c"/><text x="814" y="454">Realized</text>
+</g></svg>

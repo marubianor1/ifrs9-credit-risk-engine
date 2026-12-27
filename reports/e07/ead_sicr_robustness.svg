@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="440" viewBox="0 0 1100 440" role="img">
+<title>Exposure and staging sensitivity</title><rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" font-size="15" fill="#19344d">
+<text x="30" y="42" font-size="25" font-weight="bold">Exposure and staging sensitivity</text>
+<text x="30" y="74">OOT · full exposure sample and seeded quarterly staging sample</text>
+<text x="30" y="125" font-size="18">Contractual MAE ($) · months to default</text>
+<text x="30" y="186.0">0-3</text>
+<rect x="190" y="170.0" width="86.803" height="21" fill="#285979"/>
+<text x="286.803" y="186.0">786</text>
+<text x="30" y="233.0">4-6</text>
+<rect x="190" y="217.0" width="141.638" height="21" fill="#007568"/>
+<text x="341.638" y="233.0">1,283</text>
+<text x="30" y="280.0">7-12</text>
+<rect x="190" y="264.0" width="162.740" height="21" fill="#007568"/>
+<text x="362.740" y="280.0">1,474</text>
+<text x="30" y="327.0">13-24</text>
+<rect x="190" y="311.0" width="181.232" height="21" fill="#007568"/>
+<text x="381.232" y="327.0">1,642</text>
+<text x="30" y="374.0">25-60</text>
+<rect x="190" y="358.0" width="235.000" height="21" fill="#007568"/>
+<text x="435.000" y="374.0">2,129</text>
+<text x="570" y="125" font-size="18">Stage 2 share</text>
+<text x="570" y="186.0">base_2x</text>
+<rect x="730" y="170.0" width="215.871" height="21" fill="#285979"/>
+<text x="955.871" y="186.0">8.05%</text>
+<text x="570" y="207.36363636363637">relative_1.5x</text>
+<rect x="730" y="191.36363636363637" width="215.871" height="21" fill="#007568"/>
+<text x="955.871" y="207.36363636363637">8.05%</text>
+<text x="570" y="228.72727272727272">relative_1.9x</text>
+<rect x="730" y="212.72727272727272" width="215.871" height="21" fill="#007568"/>
+<text x="955.871" y="228.72727272727272">8.05%</text>
+<text x="570" y="250.0909090909091">relative_2.1x</text>
+<rect x="730" y="234.0909090909091" width="215.871" height="21" fill="#007568"/>
+<text x="955.871" y="250.0909090909091">8.05%</text>
+<text x="570" y="271.45454545454544">relative_3x</text>
+<rect x="730" y="255.45454545454544" width="215.871" height="21" fill="#007568"/>
+<text x="955.871" y="271.45454545454544">8.05%</text>
+<text x="570" y="292.8181818181818">relative_1.01x</text>
+<rect x="730" y="276.8181818181818" width="235.000" height="21" fill="#007568"/>
+<text x="975.000" y="292.8181818181818">8.77%</text>
+<text x="570" y="314.1818181818182">absolute_49bp</text>
+<rect x="730" y="298.1818181818182" width="216.051" height="21" fill="#007568"/>
+<text x="956.051" y="314.1818181818182">8.06%</text>
+<text x="570" y="335.5454545454545">absolute_51bp</text>
+<rect x="730" y="319.5454545454545" width="216.012" height="21" fill="#007568"/>
+<text x="956.012" y="335.5454545454545">8.06%</text>
+<text x="570" y="356.9090909090909">absolute_50bp</text>
+<rect x="730" y="340.9090909090909" width="216.012" height="21" fill="#007568"/>
+<text x="956.012" y="356.9090909090909">8.06%</text>
+<text x="570" y="378.27272727272725">absolute_100bp</text>
+<rect x="730" y="362.27272727272725" width="215.871" height="21" fill="#007568"/>
+<text x="955.871" y="378.27272727272725">8.05%</text>
+<text x="570" y="399.6363636363636">either_2x_50bp</text>
+<rect x="730" y="383.6363636363636" width="216.012" height="21" fill="#007568"/>
+<text x="956.012" y="399.6363636363636">8.06%</text>
+</g></svg>

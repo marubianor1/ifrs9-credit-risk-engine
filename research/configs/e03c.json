@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "performance": "data/silver/freddie/performance/*/*.parquet",
+  "archive": "artifacts/lgd/lgd_v1_2/lgd_episodes.parquet",
+  "cutoff": "2026-03-01",
+  "oot_start": "2022-01-01",
+  "oot_end": "2025-03-01",
+  "terminal_months": 60,
+  "redefault_months": 12,
+  "rules": {"archived_bug_2m": 2, "strict_3m": 3, "strict_6m": 6, "strict_12m": 12}
+}

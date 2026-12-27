@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="440" viewBox="0 0 1100 440" role="img">
+<title>Recovery evidence and landmark sensitivity</title><rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" font-size="15" fill="#19344d">
+<text x="30" y="42" font-size="25" font-weight="bold">Recovery evidence and landmark sensitivity</text>
+<text x="30" y="74">Mature resolved OOT · recorded targets · open episodes assigned zero at landmarks</text>
+<text x="30" y="125" font-size="18">Mean LGD · identification limits</text>
+<text x="30" y="186.0">Lower</text>
+<rect x="190" y="170.0" width="1.890" height="21" fill="#285979"/>
+<text x="201.890" y="186.0">0.78%</text>
+<text x="30" y="264.3333333333333">Recorded</text>
+<rect x="190" y="248.33333333333331" width="51.214" height="21" fill="#007568"/>
+<text x="251.214" y="264.3333333333333">21.22%</text>
+<text x="30" y="342.66666666666663">Upper</text>
+<rect x="190" y="326.66666666666663" width="235.000" height="21" fill="#007568"/>
+<text x="435.000" y="342.66666666666663">97.37%</text>
+<text x="570" y="125" font-size="18">Mean LGD · report cutoff</text>
+<text x="570" y="186.0">Month 12</text>
+<rect x="730" y="170.0" width="136.002" height="21" fill="#285979"/>
+<text x="876.002" y="186.0">12.28%</text>
+<text x="570" y="244.75">Month 24</text>
+<rect x="730" y="228.75" width="187.279" height="21" fill="#007568"/>
+<text x="927.279" y="244.75">16.91%</text>
+<text x="570" y="303.5">Month 36</text>
+<rect x="730" y="287.5" width="223.598" height="21" fill="#007568"/>
+<text x="963.598" y="303.5">20.19%</text>
+<text x="570" y="362.25">Full</text>
+<rect x="730" y="346.25" width="235.000" height="21" fill="#007568"/>
+<text x="975.000" y="362.25">21.22%</text>
+</g></svg>

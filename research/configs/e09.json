@@ -1,0 +1,8 @@
+{
+ "version": 1, "seed": 20261222,
+ "parent": "research/configs/e04.json",
+ "missing": [0.1, 0.3], "noise": [0.1, 0.3],
+ "continuous": ["original_credit_score","original_dti","original_ltv","current_actual_upb","current_interest_rate","current_upb_to_original_upb"],
+ "shift_ltv": 90, "shift_weight": 4,
+ "budgets": [0.01,0.05,0.1]
+}

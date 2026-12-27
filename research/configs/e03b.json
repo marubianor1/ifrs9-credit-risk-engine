@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "episodes": "artifacts/lgd/lgd_v1_2/lgd_episodes.parquet",
+  "performance": "data/silver/freddie/performance/*/*.parquet",
+  "cutoff": "2026-03-01",
+  "split": "OOT",
+  "probation_months": 12,
+  "lag_edges": [0, 3, 6, 12, 24, 36, 60]
+}

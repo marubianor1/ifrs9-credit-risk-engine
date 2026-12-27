@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "seed": 20261222,
+  "replications": 200,
+  "bootstrap_draws": 20000,
+  "blocks": [2, 3, 4],
+  "base": {"capacity": 0.05, "cost": 0.02, "w": 0, "b": 0, "s": 0.5, "fn": 20},
+  "alternatives": {"capacity": [0.01, 0.10], "cost": [0, 0.10], "w": [0.5, 1], "b": [-0.5, 0.5], "s": [0, 1], "fn": [5, 50]},
+  "design": "Simulated behaviour only. One change per scenario. Human-only is unconstrained. False alarms cost one unit. No causal intervention effect.",
+  "metrics": "Counts averaged over paired draws. Review rate includes all human work. Escalation excludes human-only. Overrides are action changes vs AI. Error capture is share of A squared error reviewed. Retained Brier uses A. Cost per correction is review expenditure divided by gross corrected AI errors. Negative break-even prices require a subsidy. Blank denotes undefined."
+}

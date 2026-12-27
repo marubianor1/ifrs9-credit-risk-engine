@@ -1,0 +1,37 @@
+{
+  "config": {
+    "artifact_dir": "artifacts/lgd/lgd_v1_2",
+    "cutoff": "2026-03-01",
+    "maturity_months": [
+      12,
+      24,
+      36,
+      60
+    ],
+    "primary_months": 36,
+    "split": "OOT",
+    "version": 1
+  },
+  "duckdb_settings": {
+    "memory_limit": "512MB",
+    "threads": 1
+  },
+  "input_sha256": {
+    "backtesting_split.csv": "872bfa8583dc7a8749f1b318ac6fefcad6ae6678d1d33c25f3128cd9b63c82fc",
+    "config_snapshot.json": "b6edfd3b5c58d4cfc0e2d2cc16daf61c5dde1e235c42d02e2b794d8643bbb175",
+    "e03.json": "4063333083cc74b886f5387a0b3abf8a3fc353b0ca5c31bfb08a1e12106a36d3",
+    "e03.py": "c1ac83a3ac64b21f9ca6de2e90325d1cec2fdb5379d67f37f686a8bb7a1b031d",
+    "lgd_episodes.parquet": "91d65343a2c807ee733b1ae20a7522dd10c480af74bdf36d4e61cfb64c12a708"
+  },
+  "output_sha256": {
+    "cohort_maturity_summary.csv": "85b54d3f1af0317df1b063edc394d279facf56bdfd9e8670ff70c668387c7681",
+    "lgd_decomposition.csv": "797a6a81888f0692b60b07376c7a2894fd2f35017541adaaed45d2f5bc3a6d0a",
+    "lgd_maturity_and_bias.svg": "113c919228175d23cf8081f0e26fef9a8635eb75de5869ed54afe4647ac85802",
+    "resolution_selection_diagnostics.csv": "5eb8bba8bcb14f6c7f54a25dfb9e11786479df664ec1777c25e7a3304389db43"
+  },
+  "versions": {
+    "duckdb": "1.5.5",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3"
+  }
+}

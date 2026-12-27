@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="440" viewBox="0 0 1100 440" role="img">
+<title>Terminal ownership and recorded severity</title><rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" font-size="15" fill="#19344d">
+<text x="30" y="42" font-size="25" font-weight="bold">Terminal ownership and recorded severity</text>
+<text x="30" y="74">Strict three-month probation · resolved OOT entries · fixed forecasts</text>
+<text x="30" y="125" font-size="18">Eligible sample · mean LGD</text>
+<text x="30" y="186.0">Duplicated</text>
+<rect x="190" y="170.0" width="235.000" height="21" fill="#285979"/>
+<text x="435.000" y="186.0">21.03%</text>
+<text x="30" y="244.75">Latest only</text>
+<rect x="190" y="228.75" width="203.063" height="21" fill="#007568"/>
+<text x="403.063" y="244.75">18.17%</text>
+<text x="30" y="303.5">Truncated</text>
+<rect x="190" y="287.5" width="154.578" height="21" fill="#007568"/>
+<text x="354.578" y="303.5">13.83%</text>
+<text x="30" y="362.25">First consolidated</text>
+<rect x="190" y="346.25" width="181.955" height="21" fill="#007568"/>
+<text x="381.955" y="362.25">16.28%</text>
+<text x="570" y="125" font-size="18">Common entries · mean LGD</text>
+<text x="570" y="186.0">Duplicated</text>
+<rect x="730" y="170.0" width="206.985" height="21" fill="#285979"/>
+<text x="946.985" y="186.0">14.34%</text>
+<text x="570" y="244.75">Latest only</text>
+<rect x="730" y="228.75" width="187.597" height="21" fill="#007568"/>
+<text x="927.597" y="244.75">13.00%</text>
+<text x="570" y="303.5">Truncated</text>
+<rect x="730" y="287.5" width="148.328" height="21" fill="#007568"/>
+<text x="888.328" y="303.5">10.28%</text>
+<text x="570" y="362.25">First consolidated</text>
+<rect x="730" y="346.25" width="235.000" height="21" fill="#007568"/>
+<text x="975.000" y="362.25">16.28%</text>
+</g></svg>

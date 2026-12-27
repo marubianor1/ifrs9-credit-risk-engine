@@ -1,0 +1,3 @@
+cohort,episodes,loans,unresolved,early_censored,resolved_by_horizon,fallback,cures,liquidations,other,max_followup,km_open_last,km_cure_last,km_cure_prediction,part_cure_prediction,resolved_cure_share,part_resolved_cure,future_supported,conditional_future_lgd,target_lower,target_upper
+immature,5326,4597,436,436,4890,3943,4096,147,647,35,0.020072579249,0.802494453634,0.753382649228,0.652276508206,0.837627811861,0.652145566811,436,0.301630728878,0.153462951312,0.975655966708
+mature,2359,2219,16,0,2331,1780,1957,61,313,36,0.011869436202,0.829588808817,0.749547822656,0.649041216955,0.839553839554,0.649004592106,0,,0.208550182146,0.974976634033

@@ -1,0 +1,68 @@
+{
+  "code_sha256": "ea940f7129aa01c30dadb9fb1311664ea6c293599d0da2b25e530b557eba4779",
+  "config": {
+    "cutoff": "2026-03-01",
+    "first_test_year": 2021,
+    "fit_cutoff": "2020-12-01",
+    "last_test_year": 2022,
+    "monthly": "data/silver/freddie/performance/*/*.parquet",
+    "months": 36,
+    "percent": 8,
+    "seed": 20261222,
+    "static": "data/gold/freddie/loan_static/*/*.parquet",
+    "version": 1
+  },
+  "config_sha256": "fe9c1439ae26da623b5b1b7193f69957241bb951360e8d0522eb407081c10230",
+  "duckdb_settings": {
+    "memory_limit": "512MB",
+    "threads": 1
+  },
+  "helper_sha256": "a056350ba3a25588260b47f31d5a94e1317c55d615ae3a32a09f035989f98a40",
+  "input_sha256": {
+    "data/gold/freddie/loan_static/vintage_year=2012/part-loan_static.parquet": "001548e88b42bca5e7bc1c8bb4245eb249cd551034c52a678ab46b1ea08cf4f1",
+    "data/gold/freddie/loan_static/vintage_year=2013/part-loan_static.parquet": "9c31eba70a0b13ba41b164986762450139f51177858ea4f84e170ed2664dffb5",
+    "data/gold/freddie/loan_static/vintage_year=2014/part-loan_static.parquet": "19f18fe45fefa05eebf90b8cc65883b9fe8cf1ad1ef255d31379657085377a4f",
+    "data/gold/freddie/loan_static/vintage_year=2015/part-loan_static.parquet": "d44637535288169524ee460cd6137d9cc86cce42b7f34ef3bfc04a15a16c0bc2",
+    "data/gold/freddie/loan_static/vintage_year=2016/part-loan_static.parquet": "20741d79fe7c10c4054ec7a21107fa049915d7863678bd2a9bbca89734b518de",
+    "data/gold/freddie/loan_static/vintage_year=2017/part-loan_static.parquet": "e889b7945d965b2cd37ad276d873827ff6e5bb64eaf1b51d69494a484596ae65",
+    "data/gold/freddie/loan_static/vintage_year=2018/part-loan_static.parquet": "34a984e183a47bb1be8ff2dd38b6d9adbbc4707069e655b478e9c13f8a700f9b",
+    "data/gold/freddie/loan_static/vintage_year=2019/part-loan_static.parquet": "2e50b95be87f4c055b0309a5b144f5070b0c79ccc05f18a8f2133d05c3d5f3dc",
+    "data/gold/freddie/loan_static/vintage_year=2020/part-loan_static.parquet": "c22f7c2497bfdb3349d8dd2ef5b7d6cfa8162cd7c4ba9a7954f72519206dd354",
+    "data/gold/freddie/loan_static/vintage_year=2021/part-loan_static.parquet": "2eb08f0e87961de7f77e9dc5c214fe9cece6aed383346bcb4eca1ab6433f3920",
+    "data/gold/freddie/loan_static/vintage_year=2022/part-loan_static.parquet": "81f8327ff3e889b339a8c94bf2bd5dfb88b11b733551b3a66e8f8f37c8b92256",
+    "data/gold/freddie/loan_static/vintage_year=2023/part-loan_static.parquet": "dd9c5ed6ce7c3558530d1968801574ab35d2a40c0365694e88bac13114e77652",
+    "data/gold/freddie/loan_static/vintage_year=2024/part-loan_static.parquet": "3e07033b9d6ba8399ab33348a02482185eaf31c5581c8107a5937aba28b86365",
+    "data/gold/freddie/loan_static/vintage_year=2025/part-loan_static.parquet": "cf80e85347004f5b8b2811170d58168bb8ce9fd49e84215b107d1a4f65397d5b",
+    "data/gold/freddie/loan_static/vintage_year=2026/part-loan_static.parquet": "95e4a00e24dab3caab6f5b2687a4a0821ab9d8aa00309d8802d7a21d7b5bfefe",
+    "data/silver/freddie/performance/vintage_year=2012/part-performance.parquet": "0e4c5da0420656be70650eeacedb804f9b3ef353230de130f119378eb87f1a75",
+    "data/silver/freddie/performance/vintage_year=2013/part-performance.parquet": "9622d0342280315631811e1db0f9fcbbee470391a73becd9f55a7b70a2b9bf25",
+    "data/silver/freddie/performance/vintage_year=2014/part-performance.parquet": "326b321b9c01f7bfcfa71e7b1a13c59fa3613979ae79d2891a7c97b5c2f25c73",
+    "data/silver/freddie/performance/vintage_year=2015/part-performance.parquet": "2b4fb764b6b895d9896dd13167eb2a4583c5ceae0b69748826ce051d1a746db6",
+    "data/silver/freddie/performance/vintage_year=2016/part-performance.parquet": "c924502777ea0e73003b9e360b31f339418fca8bb6203e8a363db0db98d2b77f",
+    "data/silver/freddie/performance/vintage_year=2017/part-performance.parquet": "bee6400d74998f959e1ae02e9b06fc15cac2099c2f8dbf6bfb14e42a78cdc0f6",
+    "data/silver/freddie/performance/vintage_year=2018/part-performance.parquet": "c7c733beda1400254d04bcf085809588371869e97a94665915b14f06bde89f24",
+    "data/silver/freddie/performance/vintage_year=2019/part-performance.parquet": "c1f7295faa1255a83848086e5d508ba7206584a58e7c79eefa64eb6f7970828e",
+    "data/silver/freddie/performance/vintage_year=2020/part-performance.parquet": "09d59f9de5ba75eb19a7f85787b37439b8793e73d3936f7319b40994002843d7",
+    "data/silver/freddie/performance/vintage_year=2021/part-performance.parquet": "1cf9a62c2363d60f8ffccffb97ec968394b0cb6f2fd555721323427faa644f7c",
+    "data/silver/freddie/performance/vintage_year=2022/part-performance.parquet": "1022df39dd77725ff4cc6a0e4fa0d1563ed42f8d24ce6b9a7c80599d053db1bf",
+    "data/silver/freddie/performance/vintage_year=2023/part-performance.parquet": "409d053db217802030b070b31e1098a70a94b13780faf1e79d37ce2b9b01c617",
+    "data/silver/freddie/performance/vintage_year=2024/part-performance.parquet": "b4c81f7e31b1ad512ea695d6965200bcd25ddf6e3f2f1e3b77ac61722e817196",
+    "data/silver/freddie/performance/vintage_year=2025/part-performance.parquet": "a0e855b223ae7f73347fd5ad225e7243a423ecb53f4b1ae60766da6faaa6fdc4",
+    "data/silver/freddie/performance/vintage_year=2026/part-performance.parquet": "5059c8ee73f03ef534cc408ac4bde0f65b190d16ca1eef41da972059771d5a17",
+    "poetry.lock": "3a9e7c6cfeb6c74343bfd5bd31ec0d8e8abbd559a009381072ae5f149c819691"
+  },
+  "output_sha256": {
+    "competing_risks_summary.csv": "ad015bf933fa019f1e3cd3d5758eb3ad9df11b9b1fe5b304c094b6c6e8b8942e",
+    "lifetime_pd_comparison.csv": "11fa07e361a324f0d70141c20e2e1c9b615158223a5ef3758a1c89bfc5e92526",
+    "survival_curves.svg": "48cc58d0286a33fcaaeda4f1abfd0896d0620316716bd0b3cb7468b93827473a"
+  },
+  "python": "3.11.4",
+  "sklearn": "1.9.1",
+  "test": 8015,
+  "train": 23462,
+  "versions": {
+    "duckdb": "1.5.5",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3"
+  }
+}

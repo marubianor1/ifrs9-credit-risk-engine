@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial,sans-serif" font-size="15" fill="#182e43">
+<text x="24" y="32" font-size="21">12-month default rates by snapshot year</text>
+<path d="M85 320H730" stroke="#d6dfe6"/>
+<text x="20" y="325">0.00%</text>
+<path d="M85 265H730" stroke="#d6dfe6"/>
+<text x="20" y="270">0.50%</text>
+<path d="M85 210H730" stroke="#d6dfe6"/>
+<text x="20" y="215">1.01%</text>
+<path d="M85 155H730" stroke="#d6dfe6"/>
+<text x="20" y="160">1.51%</text>
+<path d="M85 100H730" stroke="#d6dfe6"/>
+<text x="20" y="105">2.01%</text>
+<text x="145" y="345">2022</text>
+<text x="90" y="73" fill="#213755">Observed</text>
+<rect x="121" y="266.052" width="26" height="53.948" fill="#213755"/>
+<text x="270" y="73" fill="#007c79">Raw</text>
+<rect x="150" y="269.715" width="26" height="50.285" fill="#007c79"/>
+<text x="450" y="73" fill="#bd5016">Recalibrated</text>
+<rect x="179" y="123.104" width="26" height="196.896" fill="#bd5016"/>
+<text x="305" y="345">2023</text>
+<rect x="281" y="256.380" width="26" height="63.620" fill="#213755"/>
+<rect x="310" y="268.078" width="26" height="51.922" fill="#007c79"/>
+<rect x="339" y="120.000" width="26" height="200.000" fill="#bd5016"/>
+<text x="465" y="345">2024</text>
+<rect x="441" y="243.937" width="26" height="76.063" fill="#213755"/>
+<rect x="470" y="268.124" width="26" height="51.876" fill="#007c79"/>
+<rect x="499" y="121.108" width="26" height="198.892" fill="#bd5016"/>
+<text x="625" y="345">2025</text>
+<rect x="601" y="245.897" width="26" height="74.103" fill="#213755"/>
+<rect x="630" y="267.733" width="26" height="52.267" fill="#007c79"/>
+<rect x="659" y="120.879" width="26" height="199.121" fill="#bd5016"/>
+<text x="24" y="383">Equal snapshot weights · 2025 includes March only</text>
+</g></svg>
