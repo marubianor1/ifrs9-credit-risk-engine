@@ -114,3 +114,15 @@
 ## Working Paper 3 · December 2026
 
 [Draft](working_paper_3_draft.md) and [PDF](../papers/wp3/working_paper_3.pdf). E06, E07, E09, E14 and E15 examine extrapolation, scenario sensitivity, staging and human review. E08 remains blocked. Replaced literal Phi and plus-minus symbols with LaTeX math commands and updated only the TeX digest. All 38 entries passed `shasum -a 256 -c papers/wp3/sources.sha256`. Two clean pdfLaTeX and BibTeX builds yielded identical 11-page PDFs with zero final warnings. All 228 tests passed with 16 warnings and Ruff passed.
+
+## Phase 2 · Axis 4 simulated delegation and doctoral research briefs
+
+The [protocol](../research/axis_04_human_ai/protocol.md) was fixed at cdb1beb. The [simulation](../research/axis_04_human_ai/run_simulation.py) used E12's verified E11 replay of 101,435 mature snapshots on 10,917 loans across 13 quarters, with 200 paired draws per scenario. Policies saw only current forecasts and seeded random inputs. No participant observations were collected. Reviewer bias, noise and reliance are simulated assumptions. Ethics approval is required before any human-participant study.
+
+[Quarterly and pooled results](../reports/axis_04_human_ai/policy_comparison.csv) and [figure](../reports/axis_04_human_ai/axis_04_delegation_tradeoffs.svg). At a 5% quarterly limit, missed positives cost 20 units, false alarms one and reviews 0.02. Verification escalated 4.06% of cases. Mean missed positives fell from 427 to 371.315 relative to AI-only but false alarms rose from 1,180 to 3,608.96. Verification minus AI-only cost per snapshot was +0.013779 (loan-clustered 95% interval [0.009495, 0.018063], paired Monte Carlo SE 0.000054). Against random referral the difference was +0.009513 [0.005489, 0.013537]. All 2-, 3- and 4-quarter block intervals also lay above zero for both comparisons. The protocol's improvement criterion failed.
+
+Across the [sensitivity grid](../reports/axis_04_human_ai/sensitivity_grid.csv) verification cost more than AI-only in every setting, including free review. It slightly undercut random referral at full shared reliance and separately at a missed-positive cost of five. The logistic proxy and AI share training evidence. A synthetic override is not evidence of actual analyst ability. The frozen-spline variance diagnostic captured 44.04% of squared error with quarterly budgets, distinct from E09's pooled allocation. The 13 overlapping quarters limit generalisation. E08 remains blocked.
+
+Run `poetry run python research/axis_04_human_ai/run_simulation.py` from the repository root with authorised inputs. Two runs matched on all four files including the [manifest](../reports/axis_04_human_ai/input.json). Verify with `shasum -a 256 -c research/axis_04_human_ai/sources.sha256`. Tests passed (232 with 16 warnings) and Ruff passed.
+
+Application materials include [UTS](research_brief_uts_alice_dong.md), [Flinders](research_brief_flinders_matthew_stephenson.md) and a [DFCRC extension note](research_brief_dfcrc_tokenisation_note.md). They describe independent proposals.

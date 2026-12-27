@@ -242,3 +242,11 @@ reports/e16/*
 !reports/e16/*.csv
 !reports/e16/input.json
 !reports/e16/e16_lgd_identification.svg
+
+# Axis 4 aggregate simulation results only
+!reports/axis_04_human_ai/
+reports/axis_04_human_ai/*
+!reports/axis_04_human_ai/policy_comparison.csv
+!reports/axis_04_human_ai/sensitivity_grid.csv
+!reports/axis_04_human_ai/input.json
+!reports/axis_04_human_ai/axis_04_delegation_tradeoffs.svg
