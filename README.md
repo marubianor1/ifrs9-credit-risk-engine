@@ -1,6 +1,16 @@
-# IFRS 9 Credit Risk Engine
+# Financial Risk Modelling and Trustworthy Artificial Intelligence Research Framework
 
-Economic shifts can leave borrower rankings intact while materially changing the accuracy of estimated default probabilities. This Python research project studies how statistical learning and trustworthy AI can improve the accuracy, robustness, interpretability and reliability of IFRS 9 credit risk models under changing economic conditions.
+The IFRS 9 Credit Risk Engine provides a common empirical setting for one question. **How can statistical learning, probabilistic reasoning, and trustworthy artificial intelligence improve financial risk modelling and decision-making under uncertainty?**
+
+The [research axes](docs/research_axes.md) link statistical learning, uncertainty, model governance, human–AI collaboration and digital finance to the same experiments. The [alignment matrix](docs/research_alignment.md) identifies candidate research directions for Australian doctoral applications. The [delegation protocol](research/axis_04_human_ai/protocol.md) is a proposed simulation. Tokenisation remains a scoping extension. [E08 remains blocked](docs/e10_synthesis_report.md).
+
+### Working paper drafts
+
+|Paper|Question|Evidence|
+|---|---|---|
+|[WP1 · Probability calibration](papers/wp1/working_paper_1.pdf)|Does recalibration under temporal shift improve forecasts on the same loans?|[Manuscript](docs/working_paper_1_draft.md) · [Source hashes](papers/wp1/sources.sha256)|
+|[WP2 · Mortgage workouts](papers/wp2/working_paper_2.pdf)|Which losses can be identified when recovery amounts are missing?|[Manuscript](docs/working_paper_2_draft.md) · [Source hashes](papers/wp2/sources.sha256)|
+|[WP3 · Forecast robustness and human oversight](papers/wp3/working_paper_3.pdf)|When should a forecast or numerical claim trigger review?|[Manuscript](docs/working_paper_3_draft.md) · [Source hashes](papers/wp3/sources.sha256)|
 
 ## Research questions and evidence
 
