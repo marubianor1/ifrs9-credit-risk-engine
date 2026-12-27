@@ -45,6 +45,14 @@ pages = {
         st.Page("pages/report_generator.py", title="Report Generator"),
         st.Page("pages/about.py", title="Methodology"),
     ],
+    "Research Portfolio": [
+        st.Page("research/research_overview.py", title="Research Overview"),
+        st.Page("research/research_wp1.py", title="WP1 · PD & Calibration"),
+        st.Page("research/research_wp2.py", title="WP2 · LGD & Competing Exits"),
+        st.Page("research/research_wp3.py", title="WP3 · Macro & Guardrails"),
+        st.Page("research/research_axis4.py", title="Axis 4 · Human–AI Simulation"),
+        st.Page("research/research_papers.py", title="Papers & Literature"),
+    ],
 }
 
 navigation = st.navigation(pages)

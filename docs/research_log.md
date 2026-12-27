@@ -126,3 +126,9 @@ Across the [sensitivity grid](../reports/axis_04_human_ai/sensitivity_grid.csv) 
 Run `poetry run python research/axis_04_human_ai/run_simulation.py` from the repository root with authorised inputs. Two runs matched on all four files including the [manifest](../reports/axis_04_human_ai/input.json). Verify with `shasum -a 256 -c research/axis_04_human_ai/sources.sha256`. Tests passed (232 with 16 warnings) and Ruff passed.
 
 Application materials include [UTS](research_brief_uts_alice_dong.md), [Flinders](research_brief_flinders_matthew_stephenson.md) and a [DFCRC extension note](research_brief_dfcrc_tokenisation_note.md). They describe independent proposals.
+
+## Research Portfolio · Streamlit integration
+
+Added six read-only pages under [Research Portfolio](../app/streamlit_app.py) alongside the existing eleven core pages. The [cached loader](../app/services/research.py) accepts named aggregate reports, the public literature matrix and compiled papers. Missing resources produce local notices. Research views do not access individual records or run estimation, simulation or ECL. The 16 numbered study slots include blocked E08. E03B–D remain linked diagnostics. E10 decisions retain their historical scope and subsequent research labels confer no approval.
+
+Headless Streamlit AppTest navigated from the cloud-demo entrypoint to all six views, including all three PDF download controls. Checked study and governance filters, E13 sample switching, support filtering and Axis 4 scenario selection. All six views also rendered against an empty artifact directory. No server was started. The full suite passed 242 tests with 16 warnings. Ruff passed.
